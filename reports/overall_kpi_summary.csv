@@ -1,0 +1,2 @@
+total_orders,completed_orders,cancelled_orders,cancellation_rate_pct,average_delivery_minutes,average_preparation_minutes,average_pickup_wait_minutes,average_travel_minutes,average_customer_rating
+5000,4423,577,11.54,33.78,11.48,6.46,14.85,4.01

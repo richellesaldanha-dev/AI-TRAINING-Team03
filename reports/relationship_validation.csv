@@ -1,0 +1,47 @@
+dataset,check,issue_count,details
+orders,Missing order_id,0,
+orders,Duplicate order_id,0,
+deliveries,Missing delivery_id,0,
+deliveries,Duplicate delivery_id,0,
+cancellations,Missing cancellation_id,0,
+cancellations,Duplicate cancellation_id,0,
+courier_availability,Missing snapshot_id,0,
+courier_availability,Duplicate snapshot_id,0,
+courier_profiles,Missing courier_id,0,
+courier_profiles,Duplicate courier_id,0,
+merchants,Missing merchant_id,0,
+merchants,Duplicate merchant_id,0,
+customers,Missing customer_id,0,
+customers,Duplicate customer_id,0,
+customer_feedback,Missing feedback_id,0,
+customer_feedback,Duplicate feedback_id,0,
+orders,Reference to customers.customer_id,0,Checked customer_id
+orders,Reference to merchants.merchant_id,0,Checked merchant_id
+deliveries,Reference to orders.order_id,0,Checked order_id
+deliveries,Reference to courier_profiles.courier_id,0,Checked courier_id
+cancellations,Reference to orders.order_id,0,Checked order_id
+courier_availability,Reference to courier_profiles.courier_id,0,Checked courier_id
+customer_feedback,Reference to orders.order_id,0,Checked order_id
+orders,Total missing values,0,
+deliveries,Total missing values,0,
+cancellations,Total missing values,0,
+courier_availability,Total missing values,0,
+courier_profiles,Total missing values,0,
+merchants,Total missing values,0,
+customers,Total missing values,0,
+city_performance,Total missing values,0,
+customer_feedback,Total missing values,0,
+orders,Invalid timestamps in order_time,0,
+deliveries,Invalid timestamps in prep_start,0,
+deliveries,Invalid timestamps in ready_at,0,
+deliveries,Invalid timestamps in pickup_time,0,
+deliveries,Invalid timestamps in delivered_at,0,
+cancellations,Invalid timestamps in cancelled_at,0,
+courier_availability,Invalid timestamps in snapshot_time,0,
+customers,Invalid timestamps in signup_date,0,
+deliveries,Timestamp sequence: prep_start <= ready_at,0,
+deliveries,Timestamp sequence: ready_at <= pickup_time,0,
+deliveries,Timestamp sequence: pickup_time <= delivered_at,0,
+customer_feedback,Ratings outside 1-5,0,
+merchants,Negative preparation minutes,0,
+city_performance,City total reconciliation differences,0,"[{'city': 'Bangalore', 'total_orders': 1244, 'completed_orders': 1013, 'cancelled_orders': 231, 'cancellation_rate_pct': 18.57, 'actual_orders': 1244, 'difference': 0}, {'city': 'Chennai', 'total_orders': 1267, 'completed_orders': 1144, 'cancelled_orders': 123, 'cancellation_rate_pct': 9.71, 'actual_orders': 1267, 'difference': 0}, {'city': 'Hyderabad', 'total_orders': 1259, 'completed_orders': 1156, 'cancelled_orders': 103, 'cancellation_rate_pct': 8.18, 'actual_orders': 1259, 'difference': 0}, {'city': 'Mumbai', 'total_orders': 1230, 'completed_orders': 1110, 'cancelled_orders': 120, 'cancellation_rate_pct': 9.76, 'actual_orders': 1230, 'difference': 0}]"

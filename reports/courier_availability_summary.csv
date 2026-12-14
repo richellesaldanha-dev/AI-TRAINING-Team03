@@ -1,0 +1,9 @@
+city,period,total_snapshots,available_snapshots,availability_rate_pct
+Bangalore,Non-Peak,33750,22959,68.03
+Bangalore,Peak,11250,3801,33.79
+Chennai,Non-Peak,33750,22912,67.89
+Chennai,Peak,11250,7661,68.1
+Hyderabad,Non-Peak,33750,23062,68.33
+Hyderabad,Peak,11250,7549,67.1
+Mumbai,Non-Peak,33750,22936,67.96
+Mumbai,Peak,11250,7696,68.41

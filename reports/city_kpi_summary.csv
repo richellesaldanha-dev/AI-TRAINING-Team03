@@ -1,0 +1,5 @@
+city,total_orders,completed_orders,cancelled_orders,cancellation_rate_pct,avg_delivery_minutes,avg_preparation_minutes,avg_pickup_wait_minutes,avg_travel_minutes
+Bangalore,1244,1013,231,18.57,36.57,13.34,6.57,15.66
+Chennai,1267,1144,123,9.71,32.85,10.74,6.47,14.64
+Hyderabad,1259,1156,103,8.18,32.83,10.8,6.48,14.58
+Mumbai,1230,1110,120,9.76,33.18,11.24,6.31,14.61

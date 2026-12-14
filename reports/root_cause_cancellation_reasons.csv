@@ -1,0 +1,21 @@
+city,cancellation_reason,cancellation_count
+Bangalore,Courier unavailable,36
+Bangalore,Customer changed mind,58
+Bangalore,Long waiting time,42
+Bangalore,Merchant unavailable,44
+Bangalore,Payment issue,51
+Chennai,Courier unavailable,27
+Chennai,Customer changed mind,27
+Chennai,Long waiting time,19
+Chennai,Merchant unavailable,26
+Chennai,Payment issue,24
+Hyderabad,Courier unavailable,21
+Hyderabad,Customer changed mind,22
+Hyderabad,Long waiting time,19
+Hyderabad,Merchant unavailable,16
+Hyderabad,Payment issue,25
+Mumbai,Courier unavailable,20
+Mumbai,Customer changed mind,22
+Mumbai,Long waiting time,27
+Mumbai,Merchant unavailable,24
+Mumbai,Payment issue,27
