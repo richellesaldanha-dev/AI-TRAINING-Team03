@@ -1,0 +1,5 @@
+city,total_orders,completed_orders,cancelled_orders,cancellation_rate_pct
+Bangalore,1244,1013,231,18.57
+Hyderabad,1259,1156,103,8.18
+Chennai,1267,1144,123,9.71
+Mumbai,1230,1110,120,9.76

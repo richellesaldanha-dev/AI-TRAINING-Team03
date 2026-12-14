@@ -1,0 +1,578 @@
+cancellation_id,order_id,cancelled_at,cancellation_reason,cancelled_by
+CAN000001,ORD000001,2026-03-15 13:03:00,Long waiting time,Customer
+CAN000002,ORD000013,2026-01-08 18:23:00,Merchant unavailable,Customer
+CAN000003,ORD000018,2026-02-04 12:03:00,Payment issue,Merchant
+CAN000004,ORD000020,2026-03-07 16:26:00,Payment issue,System
+CAN000005,ORD000023,2026-03-27 10:10:00,Merchant unavailable,Merchant
+CAN000006,ORD000026,2026-03-12 05:34:00,Customer changed mind,Merchant
+CAN000007,ORD000042,2026-02-27 08:08:00,Courier unavailable,Customer
+CAN000008,ORD000048,2026-03-03 18:10:00,Merchant unavailable,Customer
+CAN000009,ORD000055,2026-02-08 19:38:00,Customer changed mind,Merchant
+CAN000010,ORD000066,2026-03-12 07:40:00,Customer changed mind,Merchant
+CAN000011,ORD000068,2026-01-10 23:08:00,Merchant unavailable,Customer
+CAN000012,ORD000085,2026-02-26 02:33:00,Courier unavailable,Customer
+CAN000013,ORD000086,2026-01-09 03:38:00,Merchant unavailable,Customer
+CAN000014,ORD000088,2026-03-22 17:37:00,Customer changed mind,System
+CAN000015,ORD000105,2026-01-01 12:04:00,Merchant unavailable,Customer
+CAN000016,ORD000110,2026-02-24 12:58:00,Customer changed mind,Customer
+CAN000017,ORD000118,2026-01-06 03:42:00,Merchant unavailable,System
+CAN000018,ORD000130,2026-01-04 14:47:00,Payment issue,Customer
+CAN000019,ORD000135,2026-03-04 18:35:00,Payment issue,Customer
+CAN000020,ORD000139,2026-02-19 08:20:00,Customer changed mind,Customer
+CAN000021,ORD000151,2026-01-10 00:09:00,Long waiting time,Customer
+CAN000022,ORD000162,2026-01-04 19:37:00,Courier unavailable,Merchant
+CAN000023,ORD000163,2026-01-20 17:32:00,Long waiting time,Merchant
+CAN000024,ORD000195,2026-02-09 20:13:00,Payment issue,Customer
+CAN000025,ORD000197,2026-01-15 05:16:00,Courier unavailable,Merchant
+CAN000026,ORD000198,2026-01-14 08:51:00,Customer changed mind,System
+CAN000027,ORD000199,2026-02-11 13:15:00,Payment issue,Merchant
+CAN000028,ORD000208,2026-01-13 01:52:00,Long waiting time,Merchant
+CAN000029,ORD000210,2026-01-26 00:44:00,Customer changed mind,Customer
+CAN000030,ORD000215,2026-03-12 17:07:00,Merchant unavailable,System
+CAN000031,ORD000218,2026-02-27 02:49:00,Customer changed mind,System
+CAN000032,ORD000220,2026-02-07 01:35:00,Payment issue,Merchant
+CAN000033,ORD000246,2026-02-28 17:18:00,Merchant unavailable,System
+CAN000034,ORD000262,2026-03-08 07:33:00,Payment issue,Customer
+CAN000035,ORD000270,2026-02-16 19:54:00,Courier unavailable,Merchant
+CAN000036,ORD000273,2026-01-23 03:26:00,Merchant unavailable,System
+CAN000037,ORD000276,2026-03-17 08:50:00,Customer changed mind,Merchant
+CAN000038,ORD000281,2026-01-06 01:05:00,Merchant unavailable,System
+CAN000039,ORD000283,2026-03-20 04:15:00,Customer changed mind,System
+CAN000040,ORD000308,2026-02-24 02:01:00,Payment issue,Merchant
+CAN000041,ORD000331,2026-03-02 18:00:00,Customer changed mind,System
+CAN000042,ORD000334,2026-02-17 06:19:00,Customer changed mind,Merchant
+CAN000043,ORD000337,2026-03-06 01:08:00,Payment issue,Customer
+CAN000044,ORD000338,2026-01-15 22:26:00,Customer changed mind,Merchant
+CAN000045,ORD000343,2026-03-28 05:33:00,Customer changed mind,System
+CAN000046,ORD000346,2026-03-17 12:27:00,Merchant unavailable,Customer
+CAN000047,ORD000370,2026-01-05 00:40:00,Courier unavailable,System
+CAN000048,ORD000382,2026-01-08 13:44:00,Customer changed mind,Merchant
+CAN000049,ORD000395,2026-01-06 05:34:00,Payment issue,Merchant
+CAN000050,ORD000400,2026-03-21 07:32:00,Merchant unavailable,System
+CAN000051,ORD000403,2026-03-18 00:17:00,Courier unavailable,Customer
+CAN000052,ORD000406,2026-02-17 19:56:00,Customer changed mind,Merchant
+CAN000053,ORD000410,2026-02-03 07:01:00,Courier unavailable,Customer
+CAN000054,ORD000418,2026-02-04 13:57:00,Payment issue,System
+CAN000055,ORD000422,2026-03-18 07:51:00,Customer changed mind,Customer
+CAN000056,ORD000437,2026-01-18 06:08:00,Long waiting time,Customer
+CAN000057,ORD000441,2026-03-25 11:30:00,Customer changed mind,System
+CAN000058,ORD000443,2026-02-10 08:24:00,Customer changed mind,System
+CAN000059,ORD000445,2026-01-28 16:21:00,Long waiting time,Merchant
+CAN000060,ORD000453,2026-03-05 06:42:00,Payment issue,Customer
+CAN000061,ORD000460,2026-03-21 02:45:00,Courier unavailable,Merchant
+CAN000062,ORD000462,2026-03-30 15:15:00,Long waiting time,Merchant
+CAN000063,ORD000464,2026-02-28 13:58:00,Courier unavailable,System
+CAN000064,ORD000480,2026-02-28 11:27:00,Payment issue,Customer
+CAN000065,ORD000489,2026-01-26 22:38:00,Long waiting time,Merchant
+CAN000066,ORD000497,2026-01-12 03:43:00,Payment issue,System
+CAN000067,ORD000498,2026-01-27 19:15:00,Long waiting time,Merchant
+CAN000068,ORD000513,2026-03-13 10:38:00,Merchant unavailable,System
+CAN000069,ORD000519,2026-03-14 04:35:00,Payment issue,Merchant
+CAN000070,ORD000522,2026-02-10 00:13:00,Long waiting time,Merchant
+CAN000071,ORD000538,2026-01-01 17:49:00,Customer changed mind,Merchant
+CAN000072,ORD000547,2026-01-22 02:42:00,Customer changed mind,Merchant
+CAN000073,ORD000566,2026-01-23 22:05:00,Long waiting time,Customer
+CAN000074,ORD000568,2026-02-07 08:33:00,Merchant unavailable,System
+CAN000075,ORD000578,2026-02-10 09:56:00,Payment issue,Merchant
+CAN000076,ORD000598,2026-03-11 18:46:00,Long waiting time,Merchant
+CAN000077,ORD000602,2026-01-11 17:48:00,Long waiting time,Customer
+CAN000078,ORD000605,2026-03-31 18:52:00,Customer changed mind,Merchant
+CAN000079,ORD000607,2026-03-05 01:56:00,Customer changed mind,Merchant
+CAN000080,ORD000610,2026-01-06 10:29:00,Payment issue,Customer
+CAN000081,ORD000614,2026-01-20 18:12:00,Merchant unavailable,Merchant
+CAN000082,ORD000636,2026-03-28 14:56:00,Payment issue,System
+CAN000083,ORD000642,2026-02-01 05:04:00,Merchant unavailable,Merchant
+CAN000084,ORD000643,2026-03-22 17:44:00,Payment issue,System
+CAN000085,ORD000644,2026-02-04 18:38:00,Payment issue,Merchant
+CAN000086,ORD000660,2026-03-18 22:01:00,Long waiting time,System
+CAN000087,ORD000662,2026-01-27 23:24:00,Courier unavailable,Customer
+CAN000088,ORD000667,2026-03-20 16:35:00,Customer changed mind,Merchant
+CAN000089,ORD000673,2026-03-13 06:51:00,Courier unavailable,System
+CAN000090,ORD000681,2026-03-31 12:50:00,Customer changed mind,Merchant
+CAN000091,ORD000705,2026-01-04 05:39:00,Long waiting time,System
+CAN000092,ORD000717,2026-02-10 23:09:00,Customer changed mind,System
+CAN000093,ORD000725,2026-01-11 01:12:00,Long waiting time,Merchant
+CAN000094,ORD000733,2026-01-19 15:12:00,Merchant unavailable,System
+CAN000095,ORD000735,2026-01-28 04:46:00,Payment issue,Customer
+CAN000096,ORD000739,2026-02-07 12:09:00,Long waiting time,System
+CAN000097,ORD000750,2026-01-25 17:57:00,Merchant unavailable,System
+CAN000098,ORD000757,2026-03-12 06:05:00,Courier unavailable,Merchant
+CAN000099,ORD000765,2026-01-22 20:02:00,Long waiting time,Merchant
+CAN000100,ORD000776,2026-02-13 10:39:00,Long waiting time,System
+CAN000101,ORD000787,2026-01-13 10:40:00,Courier unavailable,Merchant
+CAN000102,ORD000796,2026-01-14 19:47:00,Customer changed mind,Customer
+CAN000103,ORD000813,2026-02-25 17:22:00,Customer changed mind,Merchant
+CAN000104,ORD000817,2026-03-11 13:39:00,Long waiting time,Customer
+CAN000105,ORD000828,2026-03-23 20:35:00,Long waiting time,Customer
+CAN000106,ORD000837,2026-03-13 22:26:00,Long waiting time,Merchant
+CAN000107,ORD000843,2026-02-07 06:35:00,Payment issue,Merchant
+CAN000108,ORD000854,2026-03-05 04:36:00,Payment issue,Customer
+CAN000109,ORD000855,2026-01-15 21:41:00,Merchant unavailable,System
+CAN000110,ORD000856,2026-03-01 07:48:00,Merchant unavailable,Customer
+CAN000111,ORD000857,2026-03-07 06:34:00,Courier unavailable,System
+CAN000112,ORD000864,2026-01-12 04:25:00,Long waiting time,Customer
+CAN000113,ORD000869,2026-01-12 08:20:00,Long waiting time,Customer
+CAN000114,ORD000870,2026-03-11 21:14:00,Customer changed mind,System
+CAN000115,ORD000874,2026-01-06 10:17:00,Courier unavailable,System
+CAN000116,ORD000877,2026-02-15 15:54:00,Merchant unavailable,Customer
+CAN000117,ORD000894,2026-02-07 08:37:00,Customer changed mind,Customer
+CAN000118,ORD000905,2026-01-27 12:49:00,Merchant unavailable,Merchant
+CAN000119,ORD000939,2026-02-16 07:38:00,Long waiting time,Merchant
+CAN000120,ORD000940,2026-03-26 20:17:00,Merchant unavailable,Customer
+CAN000121,ORD000947,2026-02-06 17:28:00,Customer changed mind,Merchant
+CAN000122,ORD000950,2026-03-11 12:11:00,Payment issue,Customer
+CAN000123,ORD000955,2026-03-03 10:28:00,Merchant unavailable,Merchant
+CAN000124,ORD000960,2026-01-24 21:21:00,Courier unavailable,Merchant
+CAN000125,ORD000966,2026-03-30 12:42:00,Customer changed mind,Customer
+CAN000126,ORD000968,2026-01-22 22:33:00,Long waiting time,Merchant
+CAN000127,ORD000971,2026-02-12 06:58:00,Customer changed mind,Customer
+CAN000128,ORD000976,2026-02-28 03:17:00,Long waiting time,Merchant
+CAN000129,ORD000981,2026-03-08 18:10:00,Payment issue,Merchant
+CAN000130,ORD000984,2026-02-18 01:21:00,Courier unavailable,Merchant
+CAN000131,ORD000985,2026-03-12 11:23:00,Customer changed mind,Customer
+CAN000132,ORD001003,2026-01-03 02:05:00,Courier unavailable,System
+CAN000133,ORD001021,2026-02-06 19:56:00,Customer changed mind,Merchant
+CAN000134,ORD001026,2026-02-15 09:17:00,Long waiting time,System
+CAN000135,ORD001029,2026-01-18 16:59:00,Long waiting time,Customer
+CAN000136,ORD001030,2026-01-31 10:23:00,Long waiting time,Merchant
+CAN000137,ORD001035,2026-01-12 19:24:00,Merchant unavailable,System
+CAN000138,ORD001038,2026-01-28 17:05:00,Long waiting time,Merchant
+CAN000139,ORD001053,2026-01-26 00:50:00,Payment issue,System
+CAN000140,ORD001057,2026-01-17 17:17:00,Payment issue,Merchant
+CAN000141,ORD001060,2026-01-06 03:26:00,Long waiting time,System
+CAN000142,ORD001063,2026-01-24 08:25:00,Courier unavailable,Merchant
+CAN000143,ORD001065,2026-01-05 01:38:00,Long waiting time,System
+CAN000144,ORD001068,2026-01-09 02:17:00,Courier unavailable,Customer
+CAN000145,ORD001069,2026-03-28 08:18:00,Courier unavailable,System
+CAN000146,ORD001076,2026-01-22 01:39:00,Payment issue,System
+CAN000147,ORD001090,2026-02-01 22:36:00,Payment issue,Merchant
+CAN000148,ORD001097,2026-01-28 09:57:00,Long waiting time,System
+CAN000149,ORD001105,2026-02-25 12:20:00,Courier unavailable,Merchant
+CAN000150,ORD001112,2026-02-10 21:38:00,Merchant unavailable,Customer
+CAN000151,ORD001128,2026-01-03 17:17:00,Long waiting time,System
+CAN000152,ORD001159,2026-01-31 13:06:00,Merchant unavailable,Customer
+CAN000153,ORD001173,2026-03-11 23:07:00,Merchant unavailable,System
+CAN000154,ORD001215,2026-02-06 01:00:00,Long waiting time,Customer
+CAN000155,ORD001216,2026-02-17 13:58:00,Payment issue,System
+CAN000156,ORD001218,2026-03-01 10:39:00,Courier unavailable,Merchant
+CAN000157,ORD001224,2026-03-15 12:41:00,Merchant unavailable,Customer
+CAN000158,ORD001236,2026-03-25 20:58:00,Customer changed mind,Customer
+CAN000159,ORD001245,2026-03-13 10:19:00,Long waiting time,Customer
+CAN000160,ORD001253,2026-02-27 12:20:00,Payment issue,System
+CAN000161,ORD001267,2026-01-14 17:06:00,Customer changed mind,System
+CAN000162,ORD001278,2026-03-06 18:18:00,Payment issue,Customer
+CAN000163,ORD001287,2026-03-27 12:22:00,Courier unavailable,Customer
+CAN000164,ORD001303,2026-03-09 11:29:00,Customer changed mind,Merchant
+CAN000165,ORD001309,2026-03-01 09:41:00,Long waiting time,Merchant
+CAN000166,ORD001316,2026-03-08 03:05:00,Merchant unavailable,Merchant
+CAN000167,ORD001347,2026-03-01 16:06:00,Customer changed mind,Customer
+CAN000168,ORD001356,2026-03-26 14:00:00,Courier unavailable,System
+CAN000169,ORD001358,2026-03-09 14:54:00,Payment issue,System
+CAN000170,ORD001371,2026-03-02 17:40:00,Merchant unavailable,Customer
+CAN000171,ORD001372,2026-03-24 07:18:00,Payment issue,Customer
+CAN000172,ORD001387,2026-02-26 07:12:00,Payment issue,Merchant
+CAN000173,ORD001389,2026-01-29 20:25:00,Customer changed mind,Merchant
+CAN000174,ORD001390,2026-03-06 15:03:00,Long waiting time,Customer
+CAN000175,ORD001393,2026-02-05 23:28:00,Customer changed mind,Customer
+CAN000176,ORD001397,2026-01-03 02:28:00,Long waiting time,Merchant
+CAN000177,ORD001404,2026-02-02 15:12:00,Payment issue,System
+CAN000178,ORD001449,2026-02-22 17:57:00,Customer changed mind,Customer
+CAN000179,ORD001450,2026-02-02 15:14:00,Courier unavailable,Customer
+CAN000180,ORD001457,2026-03-19 11:05:00,Payment issue,Merchant
+CAN000181,ORD001468,2026-01-22 02:53:00,Customer changed mind,Merchant
+CAN000182,ORD001475,2026-02-05 02:34:00,Long waiting time,System
+CAN000183,ORD001483,2026-02-08 01:21:00,Merchant unavailable,System
+CAN000184,ORD001484,2026-02-06 02:36:00,Payment issue,System
+CAN000185,ORD001485,2026-02-25 18:42:00,Long waiting time,Merchant
+CAN000186,ORD001487,2026-03-25 23:22:00,Customer changed mind,Customer
+CAN000187,ORD001495,2026-03-13 04:07:00,Payment issue,Customer
+CAN000188,ORD001501,2026-03-01 17:17:00,Long waiting time,Customer
+CAN000189,ORD001502,2026-02-10 17:44:00,Courier unavailable,System
+CAN000190,ORD001505,2026-03-16 22:18:00,Merchant unavailable,Customer
+CAN000191,ORD001510,2026-02-15 14:08:00,Merchant unavailable,Merchant
+CAN000192,ORD001528,2026-01-11 15:26:00,Payment issue,Merchant
+CAN000193,ORD001531,2026-01-29 15:37:00,Merchant unavailable,Customer
+CAN000194,ORD001532,2026-01-27 17:31:00,Long waiting time,System
+CAN000195,ORD001536,2026-01-19 21:50:00,Courier unavailable,System
+CAN000196,ORD001558,2026-01-20 23:41:00,Merchant unavailable,Customer
+CAN000197,ORD001596,2026-02-10 22:35:00,Payment issue,System
+CAN000198,ORD001604,2026-02-22 21:14:00,Payment issue,Customer
+CAN000199,ORD001612,2026-03-06 07:07:00,Courier unavailable,Merchant
+CAN000200,ORD001617,2026-01-20 17:43:00,Long waiting time,System
+CAN000201,ORD001621,2026-03-09 15:19:00,Courier unavailable,System
+CAN000202,ORD001654,2026-02-12 14:18:00,Merchant unavailable,Merchant
+CAN000203,ORD001658,2026-01-23 16:21:00,Merchant unavailable,Customer
+CAN000204,ORD001668,2026-02-11 18:40:00,Payment issue,Customer
+CAN000205,ORD001672,2026-03-25 19:09:00,Customer changed mind,Merchant
+CAN000206,ORD001676,2026-02-25 17:35:00,Long waiting time,Customer
+CAN000207,ORD001698,2026-03-17 23:41:00,Merchant unavailable,Merchant
+CAN000208,ORD001703,2026-01-20 02:33:00,Courier unavailable,Customer
+CAN000209,ORD001712,2026-01-09 13:38:00,Merchant unavailable,Customer
+CAN000210,ORD001750,2026-01-31 19:31:00,Customer changed mind,Customer
+CAN000211,ORD001816,2026-03-13 21:03:00,Payment issue,Merchant
+CAN000212,ORD001836,2026-01-25 09:18:00,Long waiting time,System
+CAN000213,ORD001839,2026-02-21 02:51:00,Payment issue,Merchant
+CAN000214,ORD001846,2026-02-03 07:02:00,Long waiting time,Merchant
+CAN000215,ORD001868,2026-02-17 08:36:00,Long waiting time,Customer
+CAN000216,ORD001877,2026-01-05 17:39:00,Long waiting time,Customer
+CAN000217,ORD001878,2026-03-01 02:17:00,Courier unavailable,Customer
+CAN000218,ORD001884,2026-03-24 22:19:00,Payment issue,Customer
+CAN000219,ORD001908,2026-03-26 06:37:00,Courier unavailable,System
+CAN000220,ORD001909,2026-01-30 18:29:00,Courier unavailable,Merchant
+CAN000221,ORD001911,2026-03-21 02:13:00,Payment issue,Customer
+CAN000222,ORD001926,2026-01-22 16:14:00,Payment issue,Merchant
+CAN000223,ORD001931,2026-03-19 00:25:00,Merchant unavailable,Merchant
+CAN000224,ORD001944,2026-02-15 11:51:00,Long waiting time,Customer
+CAN000225,ORD001947,2026-02-20 19:18:00,Courier unavailable,System
+CAN000226,ORD001950,2026-03-07 15:37:00,Customer changed mind,System
+CAN000227,ORD001951,2026-02-24 15:42:00,Long waiting time,Merchant
+CAN000228,ORD001966,2026-03-05 13:27:00,Customer changed mind,Merchant
+CAN000229,ORD001991,2026-02-17 00:11:00,Long waiting time,Merchant
+CAN000230,ORD002001,2026-01-09 17:08:00,Customer changed mind,Customer
+CAN000231,ORD002020,2026-01-13 01:00:00,Payment issue,System
+CAN000232,ORD002024,2026-01-19 09:53:00,Payment issue,Customer
+CAN000233,ORD002039,2026-01-05 01:32:00,Payment issue,System
+CAN000234,ORD002047,2026-01-06 09:22:00,Long waiting time,Customer
+CAN000235,ORD002055,2026-03-24 10:06:00,Customer changed mind,System
+CAN000236,ORD002084,2026-02-25 17:21:00,Payment issue,Merchant
+CAN000237,ORD002090,2026-03-25 01:40:00,Customer changed mind,Merchant
+CAN000238,ORD002091,2026-03-13 15:01:00,Customer changed mind,Customer
+CAN000239,ORD002103,2026-02-13 11:19:00,Merchant unavailable,Customer
+CAN000240,ORD002108,2026-01-26 04:57:00,Courier unavailable,Customer
+CAN000241,ORD002109,2026-02-02 13:18:00,Courier unavailable,System
+CAN000242,ORD002118,2026-03-07 05:01:00,Long waiting time,Customer
+CAN000243,ORD002119,2026-02-10 03:39:00,Courier unavailable,System
+CAN000244,ORD002123,2026-02-25 02:30:00,Payment issue,System
+CAN000245,ORD002128,2026-03-19 10:28:00,Courier unavailable,Merchant
+CAN000246,ORD002142,2026-02-20 16:21:00,Courier unavailable,Merchant
+CAN000247,ORD002177,2026-03-27 02:52:00,Customer changed mind,Merchant
+CAN000248,ORD002203,2026-01-17 22:02:00,Payment issue,Customer
+CAN000249,ORD002217,2026-02-13 18:27:00,Merchant unavailable,System
+CAN000250,ORD002228,2026-03-06 18:48:00,Courier unavailable,Customer
+CAN000251,ORD002231,2026-01-05 13:50:00,Customer changed mind,Merchant
+CAN000252,ORD002234,2026-01-02 13:33:00,Customer changed mind,System
+CAN000253,ORD002253,2026-03-19 01:39:00,Courier unavailable,Merchant
+CAN000254,ORD002261,2026-03-02 11:31:00,Courier unavailable,Customer
+CAN000255,ORD002263,2026-03-28 11:06:00,Payment issue,System
+CAN000256,ORD002283,2026-01-18 21:00:00,Payment issue,System
+CAN000257,ORD002287,2026-03-09 06:10:00,Customer changed mind,Merchant
+CAN000258,ORD002291,2026-01-25 12:54:00,Merchant unavailable,Merchant
+CAN000259,ORD002295,2026-03-28 01:08:00,Payment issue,System
+CAN000260,ORD002298,2026-01-26 10:48:00,Merchant unavailable,Merchant
+CAN000261,ORD002302,2026-01-30 12:42:00,Customer changed mind,System
+CAN000262,ORD002308,2026-01-16 06:21:00,Merchant unavailable,System
+CAN000263,ORD002321,2026-01-28 18:03:00,Payment issue,System
+CAN000264,ORD002326,2026-03-16 15:32:00,Customer changed mind,Customer
+CAN000265,ORD002330,2026-02-08 01:26:00,Merchant unavailable,Merchant
+CAN000266,ORD002364,2026-03-05 02:11:00,Merchant unavailable,System
+CAN000267,ORD002380,2026-02-26 03:11:00,Courier unavailable,Merchant
+CAN000268,ORD002384,2026-02-09 16:50:00,Courier unavailable,Customer
+CAN000269,ORD002393,2026-01-08 07:31:00,Payment issue,System
+CAN000270,ORD002396,2026-02-22 06:30:00,Merchant unavailable,Customer
+CAN000271,ORD002415,2026-03-18 07:26:00,Long waiting time,System
+CAN000272,ORD002416,2026-03-11 08:25:00,Payment issue,System
+CAN000273,ORD002444,2026-02-26 15:43:00,Merchant unavailable,Customer
+CAN000274,ORD002459,2026-01-24 19:56:00,Customer changed mind,System
+CAN000275,ORD002460,2026-03-24 22:23:00,Customer changed mind,Merchant
+CAN000276,ORD002503,2026-02-16 16:59:00,Payment issue,System
+CAN000277,ORD002512,2026-01-15 01:44:00,Courier unavailable,Customer
+CAN000278,ORD002516,2026-01-16 13:25:00,Customer changed mind,Merchant
+CAN000279,ORD002521,2026-02-13 03:40:00,Courier unavailable,System
+CAN000280,ORD002531,2026-02-07 01:42:00,Payment issue,Customer
+CAN000281,ORD002534,2026-01-22 21:17:00,Payment issue,System
+CAN000282,ORD002536,2026-01-07 10:33:00,Customer changed mind,Customer
+CAN000283,ORD002544,2026-02-07 06:29:00,Long waiting time,System
+CAN000284,ORD002545,2026-02-12 03:25:00,Customer changed mind,System
+CAN000285,ORD002561,2026-01-24 22:46:00,Payment issue,System
+CAN000286,ORD002565,2026-01-23 22:19:00,Courier unavailable,Merchant
+CAN000287,ORD002572,2026-03-25 16:50:00,Customer changed mind,Customer
+CAN000288,ORD002574,2026-02-06 06:31:00,Customer changed mind,Merchant
+CAN000289,ORD002578,2026-01-24 00:43:00,Long waiting time,Customer
+CAN000290,ORD002583,2026-02-27 12:52:00,Long waiting time,System
+CAN000291,ORD002586,2026-01-15 11:28:00,Long waiting time,Customer
+CAN000292,ORD002590,2026-02-25 06:58:00,Merchant unavailable,Merchant
+CAN000293,ORD002600,2026-02-18 17:53:00,Courier unavailable,Customer
+CAN000294,ORD002601,2026-01-28 12:37:00,Merchant unavailable,Merchant
+CAN000295,ORD002606,2026-02-24 05:34:00,Courier unavailable,Customer
+CAN000296,ORD002617,2026-03-20 21:47:00,Courier unavailable,System
+CAN000297,ORD002626,2026-02-25 21:18:00,Courier unavailable,Merchant
+CAN000298,ORD002628,2026-02-08 03:13:00,Payment issue,System
+CAN000299,ORD002634,2026-03-02 12:37:00,Long waiting time,Customer
+CAN000300,ORD002635,2026-02-15 11:41:00,Merchant unavailable,Merchant
+CAN000301,ORD002672,2026-01-20 23:53:00,Merchant unavailable,Customer
+CAN000302,ORD002675,2026-02-07 03:02:00,Merchant unavailable,Merchant
+CAN000303,ORD002691,2026-03-11 07:50:00,Payment issue,Customer
+CAN000304,ORD002697,2026-03-01 06:24:00,Long waiting time,Customer
+CAN000305,ORD002707,2026-02-20 17:29:00,Payment issue,Merchant
+CAN000306,ORD002711,2026-01-05 23:33:00,Long waiting time,Customer
+CAN000307,ORD002719,2026-02-05 16:23:00,Customer changed mind,System
+CAN000308,ORD002721,2026-03-27 01:35:00,Long waiting time,System
+CAN000309,ORD002733,2026-03-21 17:18:00,Courier unavailable,Merchant
+CAN000310,ORD002735,2026-01-20 10:25:00,Courier unavailable,Merchant
+CAN000311,ORD002747,2026-03-28 06:34:00,Payment issue,Customer
+CAN000312,ORD002749,2026-03-05 21:56:00,Customer changed mind,Merchant
+CAN000313,ORD002751,2026-02-27 04:58:00,Payment issue,Customer
+CAN000314,ORD002753,2026-03-08 23:17:00,Customer changed mind,Merchant
+CAN000315,ORD002760,2026-01-06 12:15:00,Customer changed mind,Merchant
+CAN000316,ORD002761,2026-02-27 15:25:00,Merchant unavailable,Customer
+CAN000317,ORD002762,2026-01-28 22:44:00,Customer changed mind,System
+CAN000318,ORD002778,2026-03-03 00:42:00,Courier unavailable,System
+CAN000319,ORD002782,2026-03-16 12:25:00,Courier unavailable,Customer
+CAN000320,ORD002786,2026-01-12 23:41:00,Payment issue,Merchant
+CAN000321,ORD002788,2026-01-17 20:53:00,Payment issue,System
+CAN000322,ORD002791,2026-01-07 10:09:00,Customer changed mind,Customer
+CAN000323,ORD002795,2026-01-07 16:06:00,Merchant unavailable,Merchant
+CAN000324,ORD002807,2026-03-21 09:34:00,Payment issue,System
+CAN000325,ORD002809,2026-02-27 11:21:00,Merchant unavailable,Merchant
+CAN000326,ORD002813,2026-03-06 03:48:00,Customer changed mind,Merchant
+CAN000327,ORD002814,2026-02-07 07:45:00,Customer changed mind,Customer
+CAN000328,ORD002818,2026-01-16 02:45:00,Customer changed mind,System
+CAN000329,ORD002819,2026-02-12 02:21:00,Customer changed mind,System
+CAN000330,ORD002829,2026-01-23 04:23:00,Merchant unavailable,System
+CAN000331,ORD002831,2026-03-17 19:04:00,Long waiting time,Customer
+CAN000332,ORD002843,2026-01-28 16:42:00,Payment issue,Merchant
+CAN000333,ORD002846,2026-02-10 17:21:00,Courier unavailable,System
+CAN000334,ORD002851,2026-01-27 13:18:00,Customer changed mind,Customer
+CAN000335,ORD002857,2026-02-19 21:32:00,Long waiting time,Customer
+CAN000336,ORD002859,2026-02-25 23:15:00,Merchant unavailable,Merchant
+CAN000337,ORD002863,2026-02-26 03:05:00,Payment issue,Merchant
+CAN000338,ORD002871,2026-03-03 10:30:00,Long waiting time,System
+CAN000339,ORD002878,2026-02-09 04:04:00,Customer changed mind,System
+CAN000340,ORD002894,2026-03-28 11:41:00,Courier unavailable,Customer
+CAN000341,ORD002895,2026-02-12 13:02:00,Courier unavailable,Merchant
+CAN000342,ORD002921,2026-02-12 03:44:00,Long waiting time,Customer
+CAN000343,ORD002937,2026-03-11 05:52:00,Courier unavailable,Merchant
+CAN000344,ORD002940,2026-03-05 20:31:00,Customer changed mind,Merchant
+CAN000345,ORD002945,2026-01-14 21:21:00,Payment issue,System
+CAN000346,ORD002952,2026-01-18 13:43:00,Merchant unavailable,System
+CAN000347,ORD002967,2026-03-10 01:24:00,Customer changed mind,Customer
+CAN000348,ORD002981,2026-02-22 10:10:00,Customer changed mind,Merchant
+CAN000349,ORD002985,2026-03-31 03:19:00,Payment issue,Customer
+CAN000350,ORD003008,2026-03-24 17:53:00,Long waiting time,Customer
+CAN000351,ORD003009,2026-03-23 13:19:00,Merchant unavailable,Merchant
+CAN000352,ORD003026,2026-03-03 02:00:00,Merchant unavailable,System
+CAN000353,ORD003042,2026-01-10 10:36:00,Payment issue,Customer
+CAN000354,ORD003045,2026-02-19 20:39:00,Customer changed mind,System
+CAN000355,ORD003081,2026-01-01 23:52:00,Customer changed mind,System
+CAN000356,ORD003092,2026-03-14 18:00:00,Payment issue,System
+CAN000357,ORD003094,2026-01-13 16:40:00,Merchant unavailable,System
+CAN000358,ORD003096,2026-01-18 16:29:00,Long waiting time,System
+CAN000359,ORD003106,2026-03-11 10:53:00,Customer changed mind,Customer
+CAN000360,ORD003110,2026-03-08 01:13:00,Customer changed mind,Merchant
+CAN000361,ORD003129,2026-03-06 01:35:00,Payment issue,Merchant
+CAN000362,ORD003134,2026-02-25 21:04:00,Customer changed mind,Merchant
+CAN000363,ORD003135,2026-02-24 07:29:00,Merchant unavailable,Customer
+CAN000364,ORD003160,2026-02-16 15:51:00,Courier unavailable,System
+CAN000365,ORD003168,2026-01-18 15:55:00,Customer changed mind,Merchant
+CAN000366,ORD003173,2026-02-19 12:56:00,Long waiting time,Merchant
+CAN000367,ORD003186,2026-02-15 04:00:00,Customer changed mind,Merchant
+CAN000368,ORD003189,2026-03-08 13:56:00,Merchant unavailable,System
+CAN000369,ORD003194,2026-01-17 12:25:00,Long waiting time,Customer
+CAN000370,ORD003196,2026-02-17 03:46:00,Courier unavailable,Merchant
+CAN000371,ORD003212,2026-03-07 13:10:00,Long waiting time,Merchant
+CAN000372,ORD003214,2026-02-23 09:14:00,Merchant unavailable,Merchant
+CAN000373,ORD003228,2026-02-23 02:07:00,Merchant unavailable,Customer
+CAN000374,ORD003249,2026-02-12 18:58:00,Customer changed mind,Merchant
+CAN000375,ORD003253,2026-01-26 15:57:00,Customer changed mind,Merchant
+CAN000376,ORD003255,2026-01-31 03:50:00,Long waiting time,Customer
+CAN000377,ORD003258,2026-03-07 19:50:00,Payment issue,System
+CAN000378,ORD003260,2026-01-29 13:54:00,Merchant unavailable,Customer
+CAN000379,ORD003269,2026-01-11 10:34:00,Payment issue,System
+CAN000380,ORD003273,2026-02-14 00:58:00,Long waiting time,System
+CAN000381,ORD003292,2026-01-25 04:59:00,Customer changed mind,Merchant
+CAN000382,ORD003293,2026-01-26 04:02:00,Customer changed mind,System
+CAN000383,ORD003294,2026-02-08 07:41:00,Payment issue,Merchant
+CAN000384,ORD003325,2026-02-01 01:00:00,Merchant unavailable,System
+CAN000385,ORD003333,2026-03-26 19:51:00,Merchant unavailable,Customer
+CAN000386,ORD003335,2026-01-03 00:14:00,Courier unavailable,Merchant
+CAN000387,ORD003373,2026-01-27 04:56:00,Long waiting time,System
+CAN000388,ORD003398,2026-02-15 10:05:00,Long waiting time,System
+CAN000389,ORD003403,2026-01-12 14:41:00,Long waiting time,System
+CAN000390,ORD003419,2026-02-06 06:58:00,Payment issue,Merchant
+CAN000391,ORD003430,2026-01-24 17:23:00,Customer changed mind,System
+CAN000392,ORD003431,2026-02-15 14:11:00,Merchant unavailable,Merchant
+CAN000393,ORD003435,2026-01-28 07:48:00,Payment issue,Merchant
+CAN000394,ORD003452,2026-01-04 12:17:00,Customer changed mind,System
+CAN000395,ORD003456,2026-01-12 03:59:00,Courier unavailable,System
+CAN000396,ORD003472,2026-03-06 05:39:00,Courier unavailable,Merchant
+CAN000397,ORD003475,2026-02-13 23:33:00,Courier unavailable,Merchant
+CAN000398,ORD003481,2026-03-16 06:58:00,Long waiting time,Merchant
+CAN000399,ORD003484,2026-01-17 00:26:00,Customer changed mind,Customer
+CAN000400,ORD003487,2026-02-01 07:15:00,Merchant unavailable,Customer
+CAN000401,ORD003498,2026-01-22 15:11:00,Long waiting time,System
+CAN000402,ORD003500,2026-01-25 15:57:00,Long waiting time,System
+CAN000403,ORD003507,2026-03-24 03:09:00,Payment issue,Merchant
+CAN000404,ORD003512,2026-01-31 12:20:00,Payment issue,System
+CAN000405,ORD003514,2026-01-30 12:33:00,Customer changed mind,System
+CAN000406,ORD003580,2026-02-10 08:12:00,Merchant unavailable,System
+CAN000407,ORD003582,2026-01-24 20:53:00,Customer changed mind,Customer
+CAN000408,ORD003588,2026-03-21 03:50:00,Merchant unavailable,Merchant
+CAN000409,ORD003590,2026-01-25 08:10:00,Courier unavailable,Merchant
+CAN000410,ORD003602,2026-01-24 04:08:00,Courier unavailable,System
+CAN000411,ORD003617,2026-03-02 06:11:00,Customer changed mind,System
+CAN000412,ORD003624,2026-03-17 10:28:00,Customer changed mind,Merchant
+CAN000413,ORD003632,2026-03-15 15:41:00,Merchant unavailable,Merchant
+CAN000414,ORD003660,2026-01-11 16:36:00,Courier unavailable,Merchant
+CAN000415,ORD003667,2026-01-24 11:10:00,Long waiting time,System
+CAN000416,ORD003692,2026-01-11 06:35:00,Merchant unavailable,System
+CAN000417,ORD003693,2026-02-22 14:39:00,Long waiting time,Customer
+CAN000418,ORD003701,2026-03-03 11:06:00,Courier unavailable,Merchant
+CAN000419,ORD003727,2026-03-21 23:50:00,Courier unavailable,System
+CAN000420,ORD003737,2026-03-20 06:05:00,Merchant unavailable,System
+CAN000421,ORD003744,2026-02-03 05:02:00,Long waiting time,Customer
+CAN000422,ORD003749,2026-01-17 22:25:00,Courier unavailable,System
+CAN000423,ORD003762,2026-03-11 11:23:00,Merchant unavailable,Merchant
+CAN000424,ORD003771,2026-01-12 01:42:00,Long waiting time,System
+CAN000425,ORD003780,2026-03-04 20:30:00,Payment issue,Customer
+CAN000426,ORD003787,2026-02-09 22:27:00,Customer changed mind,System
+CAN000427,ORD003791,2026-03-05 09:18:00,Courier unavailable,Merchant
+CAN000428,ORD003792,2026-03-09 15:21:00,Courier unavailable,Merchant
+CAN000429,ORD003794,2026-02-15 16:44:00,Payment issue,Merchant
+CAN000430,ORD003808,2026-03-20 05:25:00,Customer changed mind,Merchant
+CAN000431,ORD003810,2026-01-04 06:58:00,Courier unavailable,System
+CAN000432,ORD003823,2026-03-22 17:40:00,Customer changed mind,Merchant
+CAN000433,ORD003830,2026-01-09 10:25:00,Long waiting time,System
+CAN000434,ORD003834,2026-03-10 18:58:00,Payment issue,Customer
+CAN000435,ORD003837,2026-01-25 18:16:00,Payment issue,Merchant
+CAN000436,ORD003844,2026-02-24 22:56:00,Courier unavailable,System
+CAN000437,ORD003845,2026-01-20 07:49:00,Merchant unavailable,System
+CAN000438,ORD003846,2026-01-28 16:45:00,Payment issue,Customer
+CAN000439,ORD003854,2026-01-04 21:33:00,Payment issue,Merchant
+CAN000440,ORD003859,2026-03-30 22:26:00,Courier unavailable,Merchant
+CAN000441,ORD003878,2026-03-22 20:08:00,Courier unavailable,Merchant
+CAN000442,ORD003883,2026-02-05 07:09:00,Long waiting time,System
+CAN000443,ORD003891,2026-01-16 17:18:00,Payment issue,Customer
+CAN000444,ORD003892,2026-01-10 02:51:00,Payment issue,Customer
+CAN000445,ORD003911,2026-01-19 19:40:00,Merchant unavailable,Customer
+CAN000446,ORD003922,2026-01-29 03:27:00,Payment issue,Customer
+CAN000447,ORD003929,2026-03-04 02:11:00,Customer changed mind,Merchant
+CAN000448,ORD003934,2026-02-20 00:11:00,Payment issue,Customer
+CAN000449,ORD003936,2026-02-28 19:36:00,Merchant unavailable,System
+CAN000450,ORD003939,2026-01-16 08:04:00,Payment issue,Customer
+CAN000451,ORD003944,2026-03-27 08:38:00,Payment issue,Merchant
+CAN000452,ORD003949,2026-01-06 23:31:00,Payment issue,Merchant
+CAN000453,ORD003952,2026-03-05 16:27:00,Long waiting time,System
+CAN000454,ORD003971,2026-02-14 00:19:00,Courier unavailable,Merchant
+CAN000455,ORD003972,2026-01-03 12:38:00,Courier unavailable,Customer
+CAN000456,ORD003980,2026-03-27 01:14:00,Merchant unavailable,Merchant
+CAN000457,ORD003990,2026-03-10 16:36:00,Merchant unavailable,Customer
+CAN000458,ORD004000,2026-02-08 12:42:00,Courier unavailable,System
+CAN000459,ORD004003,2026-01-28 11:54:00,Long waiting time,System
+CAN000460,ORD004006,2026-03-19 20:20:00,Merchant unavailable,Merchant
+CAN000461,ORD004034,2026-01-31 04:47:00,Long waiting time,Merchant
+CAN000462,ORD004036,2026-01-10 14:31:00,Long waiting time,System
+CAN000463,ORD004039,2026-02-23 07:16:00,Merchant unavailable,System
+CAN000464,ORD004052,2026-02-05 16:11:00,Payment issue,System
+CAN000465,ORD004058,2026-02-25 01:54:00,Customer changed mind,Customer
+CAN000466,ORD004070,2026-02-17 09:57:00,Merchant unavailable,System
+CAN000467,ORD004071,2026-02-20 00:57:00,Payment issue,System
+CAN000468,ORD004072,2026-03-09 04:08:00,Long waiting time,Customer
+CAN000469,ORD004082,2026-02-14 22:58:00,Payment issue,System
+CAN000470,ORD004097,2026-03-25 20:16:00,Merchant unavailable,Merchant
+CAN000471,ORD004099,2026-01-12 03:42:00,Courier unavailable,Merchant
+CAN000472,ORD004105,2026-01-09 17:35:00,Courier unavailable,Merchant
+CAN000473,ORD004115,2026-02-26 20:38:00,Customer changed mind,Customer
+CAN000474,ORD004117,2026-03-10 04:08:00,Merchant unavailable,System
+CAN000475,ORD004122,2026-03-21 03:26:00,Customer changed mind,Merchant
+CAN000476,ORD004135,2026-02-09 08:16:00,Payment issue,Customer
+CAN000477,ORD004145,2026-02-18 13:22:00,Long waiting time,Customer
+CAN000478,ORD004154,2026-03-18 13:14:00,Customer changed mind,System
+CAN000479,ORD004155,2026-02-22 11:25:00,Courier unavailable,Merchant
+CAN000480,ORD004156,2026-03-10 03:00:00,Long waiting time,System
+CAN000481,ORD004182,2026-01-30 19:13:00,Customer changed mind,System
+CAN000482,ORD004208,2026-01-30 17:40:00,Payment issue,Customer
+CAN000483,ORD004212,2026-02-03 19:48:00,Merchant unavailable,Customer
+CAN000484,ORD004214,2026-01-15 10:59:00,Customer changed mind,Customer
+CAN000485,ORD004230,2026-03-17 06:50:00,Payment issue,Customer
+CAN000486,ORD004245,2026-03-25 02:30:00,Customer changed mind,System
+CAN000487,ORD004252,2026-02-27 19:45:00,Customer changed mind,Customer
+CAN000488,ORD004266,2026-03-06 11:27:00,Long waiting time,Merchant
+CAN000489,ORD004269,2026-01-05 19:24:00,Payment issue,Merchant
+CAN000490,ORD004273,2026-03-26 08:07:00,Customer changed mind,Customer
+CAN000491,ORD004275,2026-02-17 22:13:00,Payment issue,Customer
+CAN000492,ORD004278,2026-03-21 05:59:00,Payment issue,System
+CAN000493,ORD004282,2026-03-20 11:53:00,Courier unavailable,Merchant
+CAN000494,ORD004293,2026-01-21 09:56:00,Long waiting time,Customer
+CAN000495,ORD004295,2026-02-19 09:12:00,Merchant unavailable,Merchant
+CAN000496,ORD004305,2026-02-26 08:47:00,Courier unavailable,Customer
+CAN000497,ORD004317,2026-02-26 19:46:00,Courier unavailable,Customer
+CAN000498,ORD004319,2026-02-25 19:44:00,Merchant unavailable,Customer
+CAN000499,ORD004322,2026-02-16 06:19:00,Courier unavailable,System
+CAN000500,ORD004323,2026-03-04 03:46:00,Payment issue,Merchant
+CAN000501,ORD004327,2026-03-28 05:47:00,Customer changed mind,System
+CAN000502,ORD004354,2026-02-25 09:46:00,Payment issue,System
+CAN000503,ORD004366,2026-01-30 07:51:00,Courier unavailable,Merchant
+CAN000504,ORD004383,2026-03-09 05:12:00,Long waiting time,Merchant
+CAN000505,ORD004392,2026-03-07 08:31:00,Payment issue,System
+CAN000506,ORD004393,2026-01-10 00:06:00,Merchant unavailable,Merchant
+CAN000507,ORD004403,2026-03-09 14:16:00,Payment issue,Customer
+CAN000508,ORD004428,2026-02-24 04:28:00,Payment issue,Customer
+CAN000509,ORD004443,2026-02-28 17:47:00,Customer changed mind,System
+CAN000510,ORD004447,2026-01-27 14:06:00,Merchant unavailable,Customer
+CAN000511,ORD004472,2026-03-14 08:26:00,Long waiting time,System
+CAN000512,ORD004489,2026-02-14 11:45:00,Customer changed mind,Customer
+CAN000513,ORD004499,2026-03-20 23:28:00,Merchant unavailable,Customer
+CAN000514,ORD004500,2026-03-23 20:29:00,Long waiting time,System
+CAN000515,ORD004504,2026-02-22 14:19:00,Customer changed mind,Merchant
+CAN000516,ORD004505,2026-03-25 20:56:00,Courier unavailable,System
+CAN000517,ORD004510,2026-03-06 06:38:00,Customer changed mind,Customer
+CAN000518,ORD004522,2026-03-17 00:07:00,Payment issue,Customer
+CAN000519,ORD004539,2026-03-06 12:05:00,Merchant unavailable,Merchant
+CAN000520,ORD004541,2026-03-10 09:46:00,Merchant unavailable,Customer
+CAN000521,ORD004552,2026-03-25 00:38:00,Courier unavailable,Customer
+CAN000522,ORD004571,2026-02-05 12:03:00,Merchant unavailable,Merchant
+CAN000523,ORD004583,2026-02-05 11:25:00,Courier unavailable,System
+CAN000524,ORD004604,2026-02-14 19:35:00,Courier unavailable,Customer
+CAN000525,ORD004613,2026-03-15 14:42:00,Customer changed mind,System
+CAN000526,ORD004624,2026-01-08 18:36:00,Payment issue,Merchant
+CAN000527,ORD004625,2026-02-22 10:44:00,Courier unavailable,Customer
+CAN000528,ORD004627,2026-01-26 16:23:00,Customer changed mind,Merchant
+CAN000529,ORD004643,2026-03-20 19:50:00,Payment issue,Customer
+CAN000530,ORD004646,2026-02-14 15:34:00,Payment issue,System
+CAN000531,ORD004648,2026-01-17 02:59:00,Customer changed mind,Customer
+CAN000532,ORD004652,2026-02-18 21:06:00,Merchant unavailable,System
+CAN000533,ORD004657,2026-03-20 08:54:00,Long waiting time,System
+CAN000534,ORD004661,2026-02-17 22:54:00,Payment issue,Merchant
+CAN000535,ORD004663,2026-02-04 21:56:00,Payment issue,Customer
+CAN000536,ORD004677,2026-02-27 20:41:00,Customer changed mind,System
+CAN000537,ORD004681,2026-01-23 06:23:00,Courier unavailable,Merchant
+CAN000538,ORD004690,2026-01-30 23:06:00,Customer changed mind,System
+CAN000539,ORD004695,2026-01-02 02:24:00,Long waiting time,Customer
+CAN000540,ORD004698,2026-02-16 12:36:00,Customer changed mind,System
+CAN000541,ORD004701,2026-03-14 16:17:00,Merchant unavailable,Customer
+CAN000542,ORD004704,2026-03-02 02:13:00,Payment issue,Customer
+CAN000543,ORD004711,2026-03-12 15:05:00,Courier unavailable,System
+CAN000544,ORD004713,2026-01-13 07:23:00,Courier unavailable,Customer
+CAN000545,ORD004714,2026-01-15 09:08:00,Long waiting time,System
+CAN000546,ORD004731,2026-01-17 08:16:00,Long waiting time,Merchant
+CAN000547,ORD004737,2026-02-21 18:48:00,Merchant unavailable,System
+CAN000548,ORD004740,2026-01-28 04:06:00,Merchant unavailable,Customer
+CAN000549,ORD004744,2026-01-20 04:34:00,Courier unavailable,Customer
+CAN000550,ORD004745,2026-03-10 20:15:00,Courier unavailable,Customer
+CAN000551,ORD004746,2026-03-19 11:34:00,Merchant unavailable,Customer
+CAN000552,ORD004774,2026-02-17 07:38:00,Merchant unavailable,Merchant
+CAN000553,ORD004775,2026-03-02 16:21:00,Courier unavailable,System
+CAN000554,ORD004794,2026-01-05 23:52:00,Payment issue,System
+CAN000555,ORD004806,2026-01-20 18:03:00,Courier unavailable,Merchant
+CAN000556,ORD004847,2026-03-18 04:54:00,Long waiting time,Customer
+CAN000557,ORD004858,2026-01-31 07:50:00,Customer changed mind,System
+CAN000558,ORD004866,2026-02-24 16:32:00,Merchant unavailable,System
+CAN000559,ORD004870,2026-02-27 14:21:00,Long waiting time,Customer
+CAN000560,ORD004888,2026-02-12 20:48:00,Payment issue,System
+CAN000561,ORD004892,2026-03-10 23:59:00,Customer changed mind,System
+CAN000562,ORD004894,2026-01-23 22:30:00,Payment issue,System
+CAN000563,ORD004899,2026-03-02 17:53:00,Courier unavailable,Merchant
+CAN000564,ORD004903,2026-03-21 01:43:00,Customer changed mind,Customer
+CAN000565,ORD004910,2026-02-11 20:53:00,Merchant unavailable,Customer
+CAN000566,ORD004916,2026-03-08 06:40:00,Long waiting time,Customer
+CAN000567,ORD004928,2026-02-27 21:23:00,Payment issue,System
+CAN000568,ORD004930,2026-02-28 11:44:00,Payment issue,Customer
+CAN000569,ORD004947,2026-02-03 08:44:00,Merchant unavailable,System
+CAN000570,ORD004949,2026-03-21 17:59:00,Payment issue,Customer
+CAN000571,ORD004951,2026-02-22 21:04:00,Merchant unavailable,Customer
+CAN000572,ORD004957,2026-02-26 01:52:00,Customer changed mind,System
+CAN000573,ORD004966,2026-03-10 05:32:00,Merchant unavailable,Merchant
+CAN000574,ORD004974,2026-03-09 07:32:00,Customer changed mind,System
+CAN000575,ORD004977,2026-03-30 04:56:00,Customer changed mind,Merchant
+CAN000576,ORD004990,2026-02-06 22:35:00,Long waiting time,Customer
+CAN000577,ORD004998,2026-02-25 22:36:00,Courier unavailable,System

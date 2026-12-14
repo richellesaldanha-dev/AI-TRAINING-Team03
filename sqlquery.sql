@@ -1,0 +1,9 @@
+CREATE DATABASE deliveryiq;
+
+USE deliveryiq;
+
+SHOW DATABASES;
+
+USE deliveryiq;
+
+SHOW TABLES;SELECT COUNT(*) FROM orders;SELECT DISTINCT city FROM orders;SELECT * FROM orders LIMIT 10;

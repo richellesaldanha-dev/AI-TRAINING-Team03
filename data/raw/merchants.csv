@@ -1,0 +1,121 @@
+merchant_id,merchant_name,city,merchant_category,baseline_prep_minutes
+MER0001,Vig Ltd,Bangalore,Restaurant,14
+MER0002,Patla-Dada,Hyderabad,Cafe,11
+MER0003,"Mammen, Dada and Pingle",Chennai,Grocery,14
+MER0004,Chahal-Lall,Mumbai,Restaurant,13
+MER0005,"Pandit, Bhasin and Bedi",Bangalore,Restaurant,8
+MER0006,Nigam-Bava,Hyderabad,Cafe,15
+MER0007,"Yadav, Kari and Bains",Chennai,Cafe,14
+MER0008,"Mistry, Jain and Uppal",Mumbai,Cafe,14
+MER0009,"Sarin, Trivedi and Dani",Bangalore,Cafe,9
+MER0010,Dhingra Inc,Hyderabad,Bakery,11
+MER0011,Dubey Group,Chennai,Cafe,10
+MER0012,"Gour, Kapoor and Rege",Mumbai,Restaurant,15
+MER0013,"Gala, Sidhu and Raju",Bangalore,Bakery,13
+MER0014,"Setty, Venkataraman and Choudhury",Hyderabad,Grocery,14
+MER0015,Apte Ltd,Chennai,Cafe,11
+MER0016,Gola-Sengupta,Mumbai,Grocery,9
+MER0017,"Barad, Korpal and Majumdar",Bangalore,Restaurant,12
+MER0018,Chaudhry PLC,Hyderabad,Bakery,8
+MER0019,Tara and Sons,Chennai,Bakery,14
+MER0020,Krishnamurthy Group,Mumbai,Grocery,13
+MER0021,Wagle-Konda,Bangalore,Restaurant,14
+MER0022,"Batta, Bhavsar and Ramaswamy",Hyderabad,Cafe,10
+MER0023,Parmer-Banerjee,Chennai,Restaurant,15
+MER0024,Chandran Group,Mumbai,Grocery,15
+MER0025,Kalla Ltd,Bangalore,Cafe,14
+MER0026,Ramaswamy-Chaudhary,Hyderabad,Bakery,9
+MER0027,"Chaudhry, De and Hayre",Chennai,Grocery,11
+MER0028,Dixit LLC,Mumbai,Grocery,8
+MER0029,"Sridhar, Shanker and Sachdeva",Bangalore,Cafe,9
+MER0030,Sharaf-Murthy,Hyderabad,Cafe,13
+MER0031,Sem Group,Chennai,Bakery,13
+MER0032,Ghosh Inc,Mumbai,Grocery,15
+MER0033,"Dayal, Swamy and Bora",Bangalore,Grocery,10
+MER0034,Grover PLC,Hyderabad,Bakery,10
+MER0035,"Ahuja, Patla and Kapadia",Chennai,Restaurant,11
+MER0036,"Varma, Magar and Khosla",Mumbai,Bakery,9
+MER0037,"Venkataraman, Panchal and Balay",Bangalore,Grocery,9
+MER0038,Boase and Sons,Hyderabad,Cafe,11
+MER0039,"Lalla, Deol and Das",Chennai,Grocery,9
+MER0040,"Chander, Srivastava and Sampath",Mumbai,Cafe,13
+MER0041,Chauhan Inc,Bangalore,Bakery,11
+MER0042,Sarkar-Mane,Hyderabad,Restaurant,14
+MER0043,Pingle LLC,Chennai,Cafe,13
+MER0044,"Jain, Rege and Prabhu",Mumbai,Restaurant,10
+MER0045,Ganguly Ltd,Bangalore,Bakery,14
+MER0046,Hari PLC,Hyderabad,Grocery,14
+MER0047,Kohli and Sons,Chennai,Bakery,11
+MER0048,"Prabhu, Chaudhari and Trivedi",Mumbai,Bakery,10
+MER0049,Mody-Hayer,Bangalore,Restaurant,13
+MER0050,Ghosh-Pillay,Hyderabad,Cafe,9
+MER0051,"Sahota, Mittal and Vora",Chennai,Bakery,9
+MER0052,Char-Shan,Mumbai,Bakery,8
+MER0053,Pandey-Minhas,Bangalore,Bakery,14
+MER0054,"Karnik, Dyal and Dass",Hyderabad,Bakery,13
+MER0055,Jha-Garde,Chennai,Grocery,13
+MER0056,Kulkarni Ltd,Mumbai,Grocery,14
+MER0057,Chawla-Shere,Bangalore,Cafe,11
+MER0058,Sani Ltd,Hyderabad,Cafe,12
+MER0059,Tripathi Ltd,Chennai,Restaurant,9
+MER0060,"Dara, Pau and Gola",Mumbai,Restaurant,8
+MER0061,Chaudhari-Dugar,Bangalore,Grocery,13
+MER0062,Chand LLC,Hyderabad,Cafe,11
+MER0063,Mody Ltd,Chennai,Bakery,12
+MER0064,Aurora-Dutt,Mumbai,Restaurant,14
+MER0065,"Hayer, Ganesan and Ahuja",Bangalore,Cafe,13
+MER0066,"Ghose, Dar and Rai",Hyderabad,Cafe,12
+MER0067,Sidhu-Bawa,Chennai,Restaurant,12
+MER0068,"Sandal, Keer and Ahluwalia",Mumbai,Bakery,10
+MER0069,Wali Group,Bangalore,Cafe,8
+MER0070,Varughese LLC,Hyderabad,Grocery,11
+MER0071,Pal-Gupta,Chennai,Bakery,9
+MER0072,Roy LLC,Mumbai,Grocery,11
+MER0073,Sachdev LLC,Bangalore,Bakery,14
+MER0074,Shere LLC,Hyderabad,Restaurant,9
+MER0075,Buch-Kalla,Chennai,Bakery,8
+MER0076,Das LLC,Mumbai,Bakery,10
+MER0077,"Uppal, Chokshi and Sharaf",Bangalore,Bakery,10
+MER0078,Sagar-Golla,Hyderabad,Grocery,13
+MER0079,"Kulkarni, Gupta and Bhatia",Chennai,Restaurant,12
+MER0080,"Palla, Grover and Krish",Mumbai,Cafe,14
+MER0081,Bobal PLC,Bangalore,Bakery,13
+MER0082,Kala-Gulati,Hyderabad,Grocery,11
+MER0083,"Bail, Roy and Jayaraman",Chennai,Grocery,14
+MER0084,Tara Group,Mumbai,Grocery,9
+MER0085,"Lall, Rao and Devi",Bangalore,Grocery,8
+MER0086,"Thakkar, Srinivasan and Mutti",Hyderabad,Restaurant,8
+MER0087,Balay-Wali,Chennai,Bakery,13
+MER0088,Kapur LLC,Mumbai,Cafe,11
+MER0089,Natarajan-Minhas,Bangalore,Cafe,9
+MER0090,"Yogi, Bumb and Naidu",Hyderabad,Bakery,12
+MER0091,Johal-Kala,Chennai,Bakery,9
+MER0092,Palan PLC,Mumbai,Grocery,13
+MER0093,"Kakar, Balay and Balakrishnan",Bangalore,Grocery,11
+MER0094,Vala-Bora,Hyderabad,Restaurant,11
+MER0095,Tiwari Group,Chennai,Restaurant,10
+MER0096,Chhabra Inc,Mumbai,Cafe,13
+MER0097,Baria PLC,Bangalore,Cafe,10
+MER0098,Kalita LLC,Hyderabad,Bakery,8
+MER0099,Gupta Ltd,Chennai,Grocery,8
+MER0100,Datta Inc,Mumbai,Grocery,15
+MER0101,Pau Inc,Bangalore,Grocery,15
+MER0102,"Vaidya, Dayal and Ghose",Hyderabad,Grocery,13
+MER0103,Gera-Banik,Chennai,Grocery,10
+MER0104,"Batta, Agrawal and Majumdar",Mumbai,Bakery,15
+MER0105,Gopal-Mody,Bangalore,Grocery,14
+MER0106,Mody-Rastogi,Hyderabad,Grocery,13
+MER0107,Sandhu LLC,Chennai,Bakery,11
+MER0108,Garde Ltd,Mumbai,Cafe,10
+MER0109,"Bora, Barman and Bava",Bangalore,Restaurant,8
+MER0110,"Acharya, Parmar and Devan",Hyderabad,Grocery,15
+MER0111,Wadhwa-Jaggi,Chennai,Restaurant,11
+MER0112,Chander Inc,Mumbai,Cafe,9
+MER0113,"Koshy, Khurana and Iyer",Bangalore,Cafe,10
+MER0114,"Bhakta, Bhakta and Chanda",Hyderabad,Bakery,12
+MER0115,Kant Group,Chennai,Cafe,9
+MER0116,Shetty and Sons,Mumbai,Grocery,14
+MER0117,"Sule, Sandhu and Minhas",Bangalore,Restaurant,14
+MER0118,Ben Inc,Hyderabad,Grocery,13
+MER0119,Rege LLC,Chennai,Cafe,11
+MER0120,"Bhatia, Bhagat and Bhattacharyya",Mumbai,Grocery,13

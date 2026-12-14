@@ -1,0 +1,1977 @@
+feedback_id,order_id,rating,feedback_text
+FDB000001,ORD000003,3,Good service
+FDB000002,ORD000007,5,Good service
+FDB000003,ORD000008,5,Could be faster
+FDB000004,ORD000010,1,Good service
+FDB000005,ORD000011,5,Good service
+FDB000006,ORD000017,3,Order arrived in good condition
+FDB000007,ORD000021,2,Order arrived in good condition
+FDB000008,ORD000024,4,Very satisfied
+FDB000009,ORD000025,5,Good service
+FDB000010,ORD000029,5,Very satisfied
+FDB000011,ORD000030,5,Good service
+FDB000012,ORD000034,2,Order arrived in good condition
+FDB000013,ORD000037,5,Could be faster
+FDB000014,ORD000038,3,Order arrived in good condition
+FDB000015,ORD000039,2,Very satisfied
+FDB000016,ORD000040,3,Delivery was late
+FDB000017,ORD000046,4,Delivery was late
+FDB000018,ORD000051,4,Good service
+FDB000019,ORD000052,4,Good service
+FDB000020,ORD000059,4,Could be faster
+FDB000021,ORD000062,3,Delivery was late
+FDB000022,ORD000067,2,Good service
+FDB000023,ORD000069,5,Very satisfied
+FDB000024,ORD000070,4,Delivery was late
+FDB000025,ORD000071,2,Could be faster
+FDB000026,ORD000072,3,Very satisfied
+FDB000027,ORD000081,4,Order arrived in good condition
+FDB000028,ORD000084,5,Very satisfied
+FDB000029,ORD000090,4,Could be faster
+FDB000030,ORD000091,5,Order arrived in good condition
+FDB000031,ORD000097,4,Could be faster
+FDB000032,ORD000098,2,Order arrived in good condition
+FDB000033,ORD000099,5,Order arrived in good condition
+FDB000034,ORD000102,5,Order arrived in good condition
+FDB000035,ORD000106,5,Could be faster
+FDB000036,ORD000108,2,Order arrived in good condition
+FDB000037,ORD000109,4,Very satisfied
+FDB000038,ORD000114,5,Order arrived in good condition
+FDB000039,ORD000115,5,Delivery was late
+FDB000040,ORD000117,3,Very satisfied
+FDB000041,ORD000119,4,Good service
+FDB000042,ORD000121,4,Good service
+FDB000043,ORD000123,4,Could be faster
+FDB000044,ORD000124,5,Very satisfied
+FDB000045,ORD000127,5,Good service
+FDB000046,ORD000132,5,Very satisfied
+FDB000047,ORD000133,5,Order arrived in good condition
+FDB000048,ORD000137,3,Delivery was late
+FDB000049,ORD000138,3,Delivery was late
+FDB000050,ORD000146,4,Order arrived in good condition
+FDB000051,ORD000147,4,Could be faster
+FDB000052,ORD000148,5,Order arrived in good condition
+FDB000053,ORD000149,1,Very satisfied
+FDB000054,ORD000153,5,Good service
+FDB000055,ORD000155,4,Order arrived in good condition
+FDB000056,ORD000156,5,Good service
+FDB000057,ORD000158,2,Order arrived in good condition
+FDB000058,ORD000159,5,Delivery was late
+FDB000059,ORD000161,5,Very satisfied
+FDB000060,ORD000165,3,Delivery was late
+FDB000061,ORD000166,1,Delivery was late
+FDB000062,ORD000168,5,Delivery was late
+FDB000063,ORD000169,4,Very satisfied
+FDB000064,ORD000171,5,Order arrived in good condition
+FDB000065,ORD000172,5,Very satisfied
+FDB000066,ORD000173,5,Delivery was late
+FDB000067,ORD000174,5,Very satisfied
+FDB000068,ORD000175,5,Order arrived in good condition
+FDB000069,ORD000176,3,Could be faster
+FDB000070,ORD000177,5,Delivery was late
+FDB000071,ORD000178,5,Good service
+FDB000072,ORD000186,4,Order arrived in good condition
+FDB000073,ORD000193,5,Very satisfied
+FDB000074,ORD000194,2,Could be faster
+FDB000075,ORD000200,5,Order arrived in good condition
+FDB000076,ORD000203,3,Very satisfied
+FDB000077,ORD000212,5,Good service
+FDB000078,ORD000214,5,Very satisfied
+FDB000079,ORD000222,4,Could be faster
+FDB000080,ORD000223,5,Delivery was late
+FDB000081,ORD000224,3,Delivery was late
+FDB000082,ORD000226,5,Order arrived in good condition
+FDB000083,ORD000228,2,Could be faster
+FDB000084,ORD000230,3,Delivery was late
+FDB000085,ORD000232,5,Could be faster
+FDB000086,ORD000233,5,Order arrived in good condition
+FDB000087,ORD000235,3,Very satisfied
+FDB000088,ORD000238,5,Very satisfied
+FDB000089,ORD000239,4,Good service
+FDB000090,ORD000242,4,Good service
+FDB000091,ORD000251,4,Order arrived in good condition
+FDB000092,ORD000254,3,Good service
+FDB000093,ORD000256,5,Delivery was late
+FDB000094,ORD000257,4,Delivery was late
+FDB000095,ORD000258,5,Very satisfied
+FDB000096,ORD000259,4,Order arrived in good condition
+FDB000097,ORD000260,1,Delivery was late
+FDB000098,ORD000261,4,Delivery was late
+FDB000099,ORD000265,5,Good service
+FDB000100,ORD000266,5,Very satisfied
+FDB000101,ORD000269,4,Order arrived in good condition
+FDB000102,ORD000272,4,Could be faster
+FDB000103,ORD000274,3,Very satisfied
+FDB000104,ORD000275,3,Order arrived in good condition
+FDB000105,ORD000277,4,Very satisfied
+FDB000106,ORD000280,1,Could be faster
+FDB000107,ORD000284,4,Good service
+FDB000108,ORD000290,1,Very satisfied
+FDB000109,ORD000291,3,Good service
+FDB000110,ORD000292,2,Good service
+FDB000111,ORD000294,5,Delivery was late
+FDB000112,ORD000295,5,Order arrived in good condition
+FDB000113,ORD000297,4,Order arrived in good condition
+FDB000114,ORD000301,4,Very satisfied
+FDB000115,ORD000303,5,Could be faster
+FDB000116,ORD000306,5,Order arrived in good condition
+FDB000117,ORD000307,1,Good service
+FDB000118,ORD000310,4,Delivery was late
+FDB000119,ORD000312,5,Delivery was late
+FDB000120,ORD000316,5,Order arrived in good condition
+FDB000121,ORD000317,5,Could be faster
+FDB000122,ORD000318,3,Delivery was late
+FDB000123,ORD000319,5,Delivery was late
+FDB000124,ORD000320,3,Could be faster
+FDB000125,ORD000321,4,Could be faster
+FDB000126,ORD000323,2,Very satisfied
+FDB000127,ORD000324,5,Very satisfied
+FDB000128,ORD000328,4,Could be faster
+FDB000129,ORD000329,3,Good service
+FDB000130,ORD000335,4,Could be faster
+FDB000131,ORD000342,1,Very satisfied
+FDB000132,ORD000344,1,Delivery was late
+FDB000133,ORD000348,4,Very satisfied
+FDB000134,ORD000351,5,Very satisfied
+FDB000135,ORD000354,3,Could be faster
+FDB000136,ORD000356,5,Delivery was late
+FDB000137,ORD000357,3,Very satisfied
+FDB000138,ORD000358,2,Delivery was late
+FDB000139,ORD000359,3,Very satisfied
+FDB000140,ORD000362,2,Order arrived in good condition
+FDB000141,ORD000364,5,Order arrived in good condition
+FDB000142,ORD000365,5,Good service
+FDB000143,ORD000369,4,Order arrived in good condition
+FDB000144,ORD000371,3,Delivery was late
+FDB000145,ORD000377,4,Could be faster
+FDB000146,ORD000379,5,Good service
+FDB000147,ORD000381,4,Order arrived in good condition
+FDB000148,ORD000383,5,Order arrived in good condition
+FDB000149,ORD000387,3,Very satisfied
+FDB000150,ORD000390,1,Could be faster
+FDB000151,ORD000392,3,Delivery was late
+FDB000152,ORD000394,3,Could be faster
+FDB000153,ORD000402,4,Good service
+FDB000154,ORD000405,5,Good service
+FDB000155,ORD000412,5,Very satisfied
+FDB000156,ORD000413,1,Order arrived in good condition
+FDB000157,ORD000415,5,Good service
+FDB000158,ORD000416,5,Order arrived in good condition
+FDB000159,ORD000419,5,Could be faster
+FDB000160,ORD000424,2,Delivery was late
+FDB000161,ORD000426,1,Order arrived in good condition
+FDB000162,ORD000431,5,Very satisfied
+FDB000163,ORD000432,3,Could be faster
+FDB000164,ORD000433,3,Good service
+FDB000165,ORD000434,5,Delivery was late
+FDB000166,ORD000435,4,Good service
+FDB000167,ORD000436,5,Delivery was late
+FDB000168,ORD000440,3,Good service
+FDB000169,ORD000442,4,Order arrived in good condition
+FDB000170,ORD000446,3,Could be faster
+FDB000171,ORD000448,5,Could be faster
+FDB000172,ORD000449,4,Very satisfied
+FDB000173,ORD000451,2,Order arrived in good condition
+FDB000174,ORD000452,4,Delivery was late
+FDB000175,ORD000454,5,Good service
+FDB000176,ORD000457,4,Order arrived in good condition
+FDB000177,ORD000461,5,Order arrived in good condition
+FDB000178,ORD000468,3,Could be faster
+FDB000179,ORD000469,4,Very satisfied
+FDB000180,ORD000470,1,Good service
+FDB000181,ORD000474,5,Could be faster
+FDB000182,ORD000475,4,Very satisfied
+FDB000183,ORD000477,5,Good service
+FDB000184,ORD000478,5,Delivery was late
+FDB000185,ORD000479,4,Could be faster
+FDB000186,ORD000482,1,Order arrived in good condition
+FDB000187,ORD000484,4,Could be faster
+FDB000188,ORD000485,1,Very satisfied
+FDB000189,ORD000486,5,Could be faster
+FDB000190,ORD000487,5,Could be faster
+FDB000191,ORD000488,5,Delivery was late
+FDB000192,ORD000491,4,Order arrived in good condition
+FDB000193,ORD000494,2,Could be faster
+FDB000194,ORD000495,4,Delivery was late
+FDB000195,ORD000499,5,Could be faster
+FDB000196,ORD000500,2,Very satisfied
+FDB000197,ORD000503,5,Very satisfied
+FDB000198,ORD000508,3,Order arrived in good condition
+FDB000199,ORD000511,5,Very satisfied
+FDB000200,ORD000516,3,Could be faster
+FDB000201,ORD000517,3,Very satisfied
+FDB000202,ORD000521,3,Good service
+FDB000203,ORD000523,5,Order arrived in good condition
+FDB000204,ORD000524,5,Delivery was late
+FDB000205,ORD000525,5,Order arrived in good condition
+FDB000206,ORD000528,5,Good service
+FDB000207,ORD000531,4,Good service
+FDB000208,ORD000532,5,Could be faster
+FDB000209,ORD000534,5,Delivery was late
+FDB000210,ORD000535,4,Delivery was late
+FDB000211,ORD000536,3,Very satisfied
+FDB000212,ORD000539,5,Good service
+FDB000213,ORD000543,4,Could be faster
+FDB000214,ORD000545,4,Delivery was late
+FDB000215,ORD000548,5,Very satisfied
+FDB000216,ORD000549,5,Very satisfied
+FDB000217,ORD000551,1,Could be faster
+FDB000218,ORD000552,5,Good service
+FDB000219,ORD000553,5,Order arrived in good condition
+FDB000220,ORD000556,5,Good service
+FDB000221,ORD000557,4,Very satisfied
+FDB000222,ORD000563,4,Delivery was late
+FDB000223,ORD000565,5,Could be faster
+FDB000224,ORD000567,5,Good service
+FDB000225,ORD000570,4,Good service
+FDB000226,ORD000573,5,Could be faster
+FDB000227,ORD000574,4,Delivery was late
+FDB000228,ORD000583,3,Delivery was late
+FDB000229,ORD000584,4,Order arrived in good condition
+FDB000230,ORD000585,3,Order arrived in good condition
+FDB000231,ORD000587,5,Order arrived in good condition
+FDB000232,ORD000588,5,Order arrived in good condition
+FDB000233,ORD000589,4,Could be faster
+FDB000234,ORD000591,5,Could be faster
+FDB000235,ORD000592,5,Good service
+FDB000236,ORD000597,3,Very satisfied
+FDB000237,ORD000599,5,Delivery was late
+FDB000238,ORD000603,5,Could be faster
+FDB000239,ORD000609,3,Order arrived in good condition
+FDB000240,ORD000612,4,Very satisfied
+FDB000241,ORD000613,3,Order arrived in good condition
+FDB000242,ORD000615,4,Could be faster
+FDB000243,ORD000619,1,Very satisfied
+FDB000244,ORD000623,4,Very satisfied
+FDB000245,ORD000624,5,Order arrived in good condition
+FDB000246,ORD000628,5,Order arrived in good condition
+FDB000247,ORD000629,4,Delivery was late
+FDB000248,ORD000631,4,Delivery was late
+FDB000249,ORD000634,4,Could be faster
+FDB000250,ORD000637,5,Could be faster
+FDB000251,ORD000638,3,Could be faster
+FDB000252,ORD000648,4,Good service
+FDB000253,ORD000651,4,Could be faster
+FDB000254,ORD000652,2,Could be faster
+FDB000255,ORD000653,4,Order arrived in good condition
+FDB000256,ORD000655,4,Very satisfied
+FDB000257,ORD000656,5,Good service
+FDB000258,ORD000658,3,Very satisfied
+FDB000259,ORD000661,5,Good service
+FDB000260,ORD000663,4,Very satisfied
+FDB000261,ORD000668,5,Very satisfied
+FDB000262,ORD000669,2,Order arrived in good condition
+FDB000263,ORD000670,2,Could be faster
+FDB000264,ORD000671,4,Good service
+FDB000265,ORD000674,5,Order arrived in good condition
+FDB000266,ORD000675,5,Delivery was late
+FDB000267,ORD000676,1,Could be faster
+FDB000268,ORD000677,4,Could be faster
+FDB000269,ORD000683,5,Good service
+FDB000270,ORD000685,1,Delivery was late
+FDB000271,ORD000686,4,Could be faster
+FDB000272,ORD000687,5,Very satisfied
+FDB000273,ORD000688,4,Good service
+FDB000274,ORD000693,4,Could be faster
+FDB000275,ORD000695,3,Could be faster
+FDB000276,ORD000706,3,Delivery was late
+FDB000277,ORD000707,4,Very satisfied
+FDB000278,ORD000708,5,Good service
+FDB000279,ORD000710,5,Good service
+FDB000280,ORD000711,4,Could be faster
+FDB000281,ORD000712,4,Good service
+FDB000282,ORD000715,5,Order arrived in good condition
+FDB000283,ORD000718,5,Good service
+FDB000284,ORD000720,5,Good service
+FDB000285,ORD000722,5,Very satisfied
+FDB000286,ORD000723,5,Delivery was late
+FDB000287,ORD000724,5,Could be faster
+FDB000288,ORD000726,4,Delivery was late
+FDB000289,ORD000729,3,Could be faster
+FDB000290,ORD000731,4,Good service
+FDB000291,ORD000736,5,Delivery was late
+FDB000292,ORD000740,3,Very satisfied
+FDB000293,ORD000741,5,Good service
+FDB000294,ORD000742,5,Good service
+FDB000295,ORD000746,2,Delivery was late
+FDB000296,ORD000753,1,Could be faster
+FDB000297,ORD000754,5,Good service
+FDB000298,ORD000756,4,Very satisfied
+FDB000299,ORD000760,4,Could be faster
+FDB000300,ORD000762,3,Order arrived in good condition
+FDB000301,ORD000763,5,Order arrived in good condition
+FDB000302,ORD000764,5,Good service
+FDB000303,ORD000767,4,Very satisfied
+FDB000304,ORD000768,5,Delivery was late
+FDB000305,ORD000769,5,Delivery was late
+FDB000306,ORD000770,4,Delivery was late
+FDB000307,ORD000771,4,Could be faster
+FDB000308,ORD000773,3,Very satisfied
+FDB000309,ORD000782,2,Could be faster
+FDB000310,ORD000783,5,Delivery was late
+FDB000311,ORD000784,3,Could be faster
+FDB000312,ORD000786,3,Very satisfied
+FDB000313,ORD000790,5,Order arrived in good condition
+FDB000314,ORD000791,4,Very satisfied
+FDB000315,ORD000793,5,Could be faster
+FDB000316,ORD000794,3,Order arrived in good condition
+FDB000317,ORD000797,4,Order arrived in good condition
+FDB000318,ORD000799,5,Delivery was late
+FDB000319,ORD000801,5,Good service
+FDB000320,ORD000802,5,Could be faster
+FDB000321,ORD000805,4,Very satisfied
+FDB000322,ORD000807,5,Order arrived in good condition
+FDB000323,ORD000810,2,Delivery was late
+FDB000324,ORD000815,4,Very satisfied
+FDB000325,ORD000819,5,Delivery was late
+FDB000326,ORD000820,5,Order arrived in good condition
+FDB000327,ORD000821,5,Very satisfied
+FDB000328,ORD000829,3,Good service
+FDB000329,ORD000832,3,Very satisfied
+FDB000330,ORD000835,4,Order arrived in good condition
+FDB000331,ORD000838,4,Could be faster
+FDB000332,ORD000840,5,Good service
+FDB000333,ORD000841,5,Could be faster
+FDB000334,ORD000844,5,Delivery was late
+FDB000335,ORD000846,3,Delivery was late
+FDB000336,ORD000852,4,Order arrived in good condition
+FDB000337,ORD000858,3,Very satisfied
+FDB000338,ORD000859,4,Could be faster
+FDB000339,ORD000862,3,Delivery was late
+FDB000340,ORD000863,5,Delivery was late
+FDB000341,ORD000866,5,Good service
+FDB000342,ORD000868,4,Could be faster
+FDB000343,ORD000872,4,Could be faster
+FDB000344,ORD000873,5,Good service
+FDB000345,ORD000875,3,Delivery was late
+FDB000346,ORD000878,3,Delivery was late
+FDB000347,ORD000879,4,Good service
+FDB000348,ORD000880,5,Good service
+FDB000349,ORD000881,4,Could be faster
+FDB000350,ORD000883,4,Very satisfied
+FDB000351,ORD000884,5,Very satisfied
+FDB000352,ORD000885,4,Could be faster
+FDB000353,ORD000886,4,Could be faster
+FDB000354,ORD000888,4,Delivery was late
+FDB000355,ORD000891,5,Could be faster
+FDB000356,ORD000896,5,Very satisfied
+FDB000357,ORD000898,5,Good service
+FDB000358,ORD000903,2,Order arrived in good condition
+FDB000359,ORD000904,4,Good service
+FDB000360,ORD000909,4,Could be faster
+FDB000361,ORD000910,5,Good service
+FDB000362,ORD000916,5,Could be faster
+FDB000363,ORD000918,5,Order arrived in good condition
+FDB000364,ORD000919,4,Good service
+FDB000365,ORD000920,4,Very satisfied
+FDB000366,ORD000921,3,Could be faster
+FDB000367,ORD000926,4,Good service
+FDB000368,ORD000930,5,Delivery was late
+FDB000369,ORD000932,5,Order arrived in good condition
+FDB000370,ORD000934,5,Delivery was late
+FDB000371,ORD000941,3,Could be faster
+FDB000372,ORD000944,5,Delivery was late
+FDB000373,ORD000946,4,Good service
+FDB000374,ORD000949,5,Could be faster
+FDB000375,ORD000958,4,Could be faster
+FDB000376,ORD000962,5,Order arrived in good condition
+FDB000377,ORD000965,5,Delivery was late
+FDB000378,ORD000967,5,Order arrived in good condition
+FDB000379,ORD000969,5,Very satisfied
+FDB000380,ORD000970,5,Very satisfied
+FDB000381,ORD000983,5,Delivery was late
+FDB000382,ORD000986,4,Very satisfied
+FDB000383,ORD000988,5,Order arrived in good condition
+FDB000384,ORD000989,5,Very satisfied
+FDB000385,ORD000990,5,Good service
+FDB000386,ORD000996,5,Order arrived in good condition
+FDB000387,ORD000999,4,Order arrived in good condition
+FDB000388,ORD001001,4,Could be faster
+FDB000389,ORD001002,5,Good service
+FDB000390,ORD001005,5,Very satisfied
+FDB000391,ORD001006,5,Could be faster
+FDB000392,ORD001010,5,Could be faster
+FDB000393,ORD001012,5,Good service
+FDB000394,ORD001015,1,Very satisfied
+FDB000395,ORD001016,2,Order arrived in good condition
+FDB000396,ORD001017,4,Delivery was late
+FDB000397,ORD001018,1,Could be faster
+FDB000398,ORD001019,4,Order arrived in good condition
+FDB000399,ORD001020,5,Very satisfied
+FDB000400,ORD001023,5,Good service
+FDB000401,ORD001025,4,Order arrived in good condition
+FDB000402,ORD001031,3,Order arrived in good condition
+FDB000403,ORD001032,5,Delivery was late
+FDB000404,ORD001034,2,Order arrived in good condition
+FDB000405,ORD001036,4,Very satisfied
+FDB000406,ORD001041,5,Could be faster
+FDB000407,ORD001043,5,Delivery was late
+FDB000408,ORD001044,4,Delivery was late
+FDB000409,ORD001045,4,Delivery was late
+FDB000410,ORD001046,4,Delivery was late
+FDB000411,ORD001048,4,Good service
+FDB000412,ORD001055,5,Very satisfied
+FDB000413,ORD001059,5,Good service
+FDB000414,ORD001062,4,Very satisfied
+FDB000415,ORD001064,3,Delivery was late
+FDB000416,ORD001070,4,Good service
+FDB000417,ORD001073,5,Order arrived in good condition
+FDB000418,ORD001074,2,Could be faster
+FDB000419,ORD001075,4,Could be faster
+FDB000420,ORD001078,1,Good service
+FDB000421,ORD001081,5,Delivery was late
+FDB000422,ORD001082,3,Delivery was late
+FDB000423,ORD001085,4,Good service
+FDB000424,ORD001088,3,Very satisfied
+FDB000425,ORD001092,1,Could be faster
+FDB000426,ORD001095,5,Very satisfied
+FDB000427,ORD001096,5,Very satisfied
+FDB000428,ORD001098,4,Very satisfied
+FDB000429,ORD001100,3,Very satisfied
+FDB000430,ORD001101,3,Delivery was late
+FDB000431,ORD001106,3,Order arrived in good condition
+FDB000432,ORD001108,3,Good service
+FDB000433,ORD001109,5,Delivery was late
+FDB000434,ORD001110,5,Order arrived in good condition
+FDB000435,ORD001116,2,Order arrived in good condition
+FDB000436,ORD001120,5,Good service
+FDB000437,ORD001122,5,Delivery was late
+FDB000438,ORD001123,5,Very satisfied
+FDB000439,ORD001127,5,Very satisfied
+FDB000440,ORD001129,5,Order arrived in good condition
+FDB000441,ORD001133,5,Good service
+FDB000442,ORD001137,5,Order arrived in good condition
+FDB000443,ORD001139,5,Good service
+FDB000444,ORD001144,3,Could be faster
+FDB000445,ORD001152,5,Good service
+FDB000446,ORD001153,5,Order arrived in good condition
+FDB000447,ORD001154,5,Could be faster
+FDB000448,ORD001156,5,Order arrived in good condition
+FDB000449,ORD001164,4,Order arrived in good condition
+FDB000450,ORD001165,2,Could be faster
+FDB000451,ORD001166,4,Could be faster
+FDB000452,ORD001172,4,Delivery was late
+FDB000453,ORD001176,2,Very satisfied
+FDB000454,ORD001177,5,Very satisfied
+FDB000455,ORD001178,2,Order arrived in good condition
+FDB000456,ORD001181,5,Delivery was late
+FDB000457,ORD001186,3,Very satisfied
+FDB000458,ORD001189,3,Delivery was late
+FDB000459,ORD001193,5,Could be faster
+FDB000460,ORD001198,5,Order arrived in good condition
+FDB000461,ORD001199,5,Delivery was late
+FDB000462,ORD001200,4,Delivery was late
+FDB000463,ORD001201,4,Could be faster
+FDB000464,ORD001202,2,Very satisfied
+FDB000465,ORD001207,4,Could be faster
+FDB000466,ORD001209,3,Delivery was late
+FDB000467,ORD001211,4,Delivery was late
+FDB000468,ORD001212,5,Could be faster
+FDB000469,ORD001219,3,Delivery was late
+FDB000470,ORD001220,2,Good service
+FDB000471,ORD001222,3,Very satisfied
+FDB000472,ORD001225,5,Very satisfied
+FDB000473,ORD001227,4,Order arrived in good condition
+FDB000474,ORD001231,3,Good service
+FDB000475,ORD001232,5,Order arrived in good condition
+FDB000476,ORD001233,3,Very satisfied
+FDB000477,ORD001237,1,Delivery was late
+FDB000478,ORD001238,4,Very satisfied
+FDB000479,ORD001239,2,Order arrived in good condition
+FDB000480,ORD001240,4,Could be faster
+FDB000481,ORD001242,4,Order arrived in good condition
+FDB000482,ORD001243,5,Could be faster
+FDB000483,ORD001244,3,Delivery was late
+FDB000484,ORD001247,4,Delivery was late
+FDB000485,ORD001248,5,Could be faster
+FDB000486,ORD001254,3,Order arrived in good condition
+FDB000487,ORD001255,1,Good service
+FDB000488,ORD001256,2,Very satisfied
+FDB000489,ORD001258,4,Good service
+FDB000490,ORD001259,1,Could be faster
+FDB000491,ORD001260,5,Could be faster
+FDB000492,ORD001261,1,Could be faster
+FDB000493,ORD001263,4,Very satisfied
+FDB000494,ORD001264,4,Order arrived in good condition
+FDB000495,ORD001265,5,Order arrived in good condition
+FDB000496,ORD001269,4,Order arrived in good condition
+FDB000497,ORD001270,3,Could be faster
+FDB000498,ORD001271,3,Order arrived in good condition
+FDB000499,ORD001273,5,Order arrived in good condition
+FDB000500,ORD001277,5,Good service
+FDB000501,ORD001279,4,Delivery was late
+FDB000502,ORD001280,3,Very satisfied
+FDB000503,ORD001281,4,Delivery was late
+FDB000504,ORD001282,4,Could be faster
+FDB000505,ORD001285,4,Order arrived in good condition
+FDB000506,ORD001286,5,Could be faster
+FDB000507,ORD001298,4,Delivery was late
+FDB000508,ORD001301,3,Could be faster
+FDB000509,ORD001302,4,Good service
+FDB000510,ORD001306,5,Could be faster
+FDB000511,ORD001310,3,Order arrived in good condition
+FDB000512,ORD001313,2,Order arrived in good condition
+FDB000513,ORD001314,4,Delivery was late
+FDB000514,ORD001315,5,Order arrived in good condition
+FDB000515,ORD001317,5,Good service
+FDB000516,ORD001324,4,Good service
+FDB000517,ORD001327,4,Could be faster
+FDB000518,ORD001330,4,Could be faster
+FDB000519,ORD001331,2,Good service
+FDB000520,ORD001332,3,Order arrived in good condition
+FDB000521,ORD001333,5,Very satisfied
+FDB000522,ORD001335,3,Delivery was late
+FDB000523,ORD001336,4,Order arrived in good condition
+FDB000524,ORD001337,4,Could be faster
+FDB000525,ORD001344,5,Very satisfied
+FDB000526,ORD001345,5,Good service
+FDB000527,ORD001348,4,Order arrived in good condition
+FDB000528,ORD001350,4,Good service
+FDB000529,ORD001353,4,Good service
+FDB000530,ORD001355,5,Good service
+FDB000531,ORD001357,5,Could be faster
+FDB000532,ORD001360,5,Could be faster
+FDB000533,ORD001362,2,Could be faster
+FDB000534,ORD001367,1,Good service
+FDB000535,ORD001368,5,Good service
+FDB000536,ORD001369,4,Could be faster
+FDB000537,ORD001370,2,Order arrived in good condition
+FDB000538,ORD001373,4,Could be faster
+FDB000539,ORD001374,5,Delivery was late
+FDB000540,ORD001378,4,Very satisfied
+FDB000541,ORD001380,5,Could be faster
+FDB000542,ORD001381,4,Good service
+FDB000543,ORD001384,3,Very satisfied
+FDB000544,ORD001398,5,Delivery was late
+FDB000545,ORD001400,5,Delivery was late
+FDB000546,ORD001405,3,Could be faster
+FDB000547,ORD001409,3,Very satisfied
+FDB000548,ORD001412,4,Very satisfied
+FDB000549,ORD001413,5,Could be faster
+FDB000550,ORD001415,4,Order arrived in good condition
+FDB000551,ORD001417,4,Could be faster
+FDB000552,ORD001418,3,Good service
+FDB000553,ORD001420,3,Order arrived in good condition
+FDB000554,ORD001425,5,Could be faster
+FDB000555,ORD001427,5,Could be faster
+FDB000556,ORD001428,5,Could be faster
+FDB000557,ORD001429,5,Could be faster
+FDB000558,ORD001432,5,Delivery was late
+FDB000559,ORD001433,3,Order arrived in good condition
+FDB000560,ORD001434,3,Good service
+FDB000561,ORD001435,5,Delivery was late
+FDB000562,ORD001437,3,Very satisfied
+FDB000563,ORD001438,4,Order arrived in good condition
+FDB000564,ORD001439,5,Good service
+FDB000565,ORD001441,5,Order arrived in good condition
+FDB000566,ORD001443,5,Very satisfied
+FDB000567,ORD001444,5,Delivery was late
+FDB000568,ORD001445,5,Good service
+FDB000569,ORD001446,4,Order arrived in good condition
+FDB000570,ORD001448,5,Could be faster
+FDB000571,ORD001451,5,Delivery was late
+FDB000572,ORD001452,3,Order arrived in good condition
+FDB000573,ORD001453,2,Could be faster
+FDB000574,ORD001454,4,Could be faster
+FDB000575,ORD001455,4,Delivery was late
+FDB000576,ORD001460,1,Very satisfied
+FDB000577,ORD001461,2,Could be faster
+FDB000578,ORD001462,5,Delivery was late
+FDB000579,ORD001465,1,Could be faster
+FDB000580,ORD001467,5,Order arrived in good condition
+FDB000581,ORD001469,4,Delivery was late
+FDB000582,ORD001471,3,Very satisfied
+FDB000583,ORD001474,5,Good service
+FDB000584,ORD001477,4,Could be faster
+FDB000585,ORD001478,5,Could be faster
+FDB000586,ORD001481,3,Good service
+FDB000587,ORD001482,4,Delivery was late
+FDB000588,ORD001494,3,Order arrived in good condition
+FDB000589,ORD001497,5,Order arrived in good condition
+FDB000590,ORD001498,5,Very satisfied
+FDB000591,ORD001500,4,Good service
+FDB000592,ORD001504,1,Could be faster
+FDB000593,ORD001506,5,Good service
+FDB000594,ORD001508,2,Delivery was late
+FDB000595,ORD001509,4,Delivery was late
+FDB000596,ORD001511,5,Order arrived in good condition
+FDB000597,ORD001516,4,Good service
+FDB000598,ORD001519,3,Delivery was late
+FDB000599,ORD001524,4,Good service
+FDB000600,ORD001526,5,Order arrived in good condition
+FDB000601,ORD001527,5,Could be faster
+FDB000602,ORD001530,5,Delivery was late
+FDB000603,ORD001534,2,Could be faster
+FDB000604,ORD001535,4,Good service
+FDB000605,ORD001538,3,Could be faster
+FDB000606,ORD001539,2,Could be faster
+FDB000607,ORD001541,3,Very satisfied
+FDB000608,ORD001545,4,Order arrived in good condition
+FDB000609,ORD001546,4,Very satisfied
+FDB000610,ORD001549,5,Good service
+FDB000611,ORD001550,5,Good service
+FDB000612,ORD001551,3,Good service
+FDB000613,ORD001552,5,Very satisfied
+FDB000614,ORD001553,5,Order arrived in good condition
+FDB000615,ORD001554,5,Could be faster
+FDB000616,ORD001555,5,Order arrived in good condition
+FDB000617,ORD001561,5,Could be faster
+FDB000618,ORD001562,2,Could be faster
+FDB000619,ORD001563,5,Good service
+FDB000620,ORD001564,5,Very satisfied
+FDB000621,ORD001566,5,Order arrived in good condition
+FDB000622,ORD001567,5,Very satisfied
+FDB000623,ORD001568,5,Very satisfied
+FDB000624,ORD001571,5,Order arrived in good condition
+FDB000625,ORD001572,1,Good service
+FDB000626,ORD001573,3,Good service
+FDB000627,ORD001574,3,Good service
+FDB000628,ORD001575,5,Good service
+FDB000629,ORD001578,1,Delivery was late
+FDB000630,ORD001579,1,Order arrived in good condition
+FDB000631,ORD001580,3,Good service
+FDB000632,ORD001585,4,Could be faster
+FDB000633,ORD001589,4,Good service
+FDB000634,ORD001590,4,Delivery was late
+FDB000635,ORD001591,5,Delivery was late
+FDB000636,ORD001593,5,Could be faster
+FDB000637,ORD001594,5,Good service
+FDB000638,ORD001595,4,Good service
+FDB000639,ORD001597,5,Delivery was late
+FDB000640,ORD001598,5,Delivery was late
+FDB000641,ORD001609,5,Delivery was late
+FDB000642,ORD001610,4,Very satisfied
+FDB000643,ORD001620,5,Very satisfied
+FDB000644,ORD001622,5,Delivery was late
+FDB000645,ORD001623,5,Delivery was late
+FDB000646,ORD001625,5,Delivery was late
+FDB000647,ORD001627,5,Could be faster
+FDB000648,ORD001630,5,Order arrived in good condition
+FDB000649,ORD001632,2,Very satisfied
+FDB000650,ORD001635,4,Order arrived in good condition
+FDB000651,ORD001636,1,Could be faster
+FDB000652,ORD001637,5,Good service
+FDB000653,ORD001640,5,Very satisfied
+FDB000654,ORD001643,5,Very satisfied
+FDB000655,ORD001644,5,Very satisfied
+FDB000656,ORD001645,5,Good service
+FDB000657,ORD001653,3,Delivery was late
+FDB000658,ORD001655,4,Delivery was late
+FDB000659,ORD001657,5,Good service
+FDB000660,ORD001659,1,Order arrived in good condition
+FDB000661,ORD001660,4,Very satisfied
+FDB000662,ORD001663,5,Could be faster
+FDB000663,ORD001664,5,Order arrived in good condition
+FDB000664,ORD001667,5,Order arrived in good condition
+FDB000665,ORD001673,4,Good service
+FDB000666,ORD001675,5,Could be faster
+FDB000667,ORD001678,4,Very satisfied
+FDB000668,ORD001680,5,Delivery was late
+FDB000669,ORD001681,3,Could be faster
+FDB000670,ORD001683,2,Very satisfied
+FDB000671,ORD001684,5,Could be faster
+FDB000672,ORD001685,4,Delivery was late
+FDB000673,ORD001687,3,Could be faster
+FDB000674,ORD001689,5,Delivery was late
+FDB000675,ORD001691,1,Good service
+FDB000676,ORD001693,5,Very satisfied
+FDB000677,ORD001694,5,Delivery was late
+FDB000678,ORD001704,5,Could be faster
+FDB000679,ORD001707,2,Could be faster
+FDB000680,ORD001708,5,Could be faster
+FDB000681,ORD001711,4,Very satisfied
+FDB000682,ORD001713,3,Could be faster
+FDB000683,ORD001717,5,Delivery was late
+FDB000684,ORD001718,3,Very satisfied
+FDB000685,ORD001720,4,Good service
+FDB000686,ORD001725,4,Good service
+FDB000687,ORD001726,5,Very satisfied
+FDB000688,ORD001727,5,Very satisfied
+FDB000689,ORD001729,5,Very satisfied
+FDB000690,ORD001731,4,Very satisfied
+FDB000691,ORD001732,4,Very satisfied
+FDB000692,ORD001733,4,Very satisfied
+FDB000693,ORD001738,2,Could be faster
+FDB000694,ORD001744,5,Could be faster
+FDB000695,ORD001746,3,Could be faster
+FDB000696,ORD001747,4,Good service
+FDB000697,ORD001752,3,Very satisfied
+FDB000698,ORD001753,5,Could be faster
+FDB000699,ORD001758,5,Good service
+FDB000700,ORD001761,3,Very satisfied
+FDB000701,ORD001767,5,Good service
+FDB000702,ORD001768,4,Order arrived in good condition
+FDB000703,ORD001769,4,Very satisfied
+FDB000704,ORD001770,4,Could be faster
+FDB000705,ORD001772,5,Good service
+FDB000706,ORD001784,5,Order arrived in good condition
+FDB000707,ORD001786,3,Good service
+FDB000708,ORD001787,2,Good service
+FDB000709,ORD001789,3,Could be faster
+FDB000710,ORD001791,5,Very satisfied
+FDB000711,ORD001793,2,Delivery was late
+FDB000712,ORD001794,3,Very satisfied
+FDB000713,ORD001797,5,Order arrived in good condition
+FDB000714,ORD001798,5,Could be faster
+FDB000715,ORD001800,5,Order arrived in good condition
+FDB000716,ORD001802,3,Could be faster
+FDB000717,ORD001803,4,Good service
+FDB000718,ORD001809,5,Could be faster
+FDB000719,ORD001810,4,Order arrived in good condition
+FDB000720,ORD001811,2,Very satisfied
+FDB000721,ORD001813,5,Could be faster
+FDB000722,ORD001818,4,Good service
+FDB000723,ORD001821,4,Delivery was late
+FDB000724,ORD001822,5,Very satisfied
+FDB000725,ORD001825,1,Very satisfied
+FDB000726,ORD001832,5,Delivery was late
+FDB000727,ORD001834,5,Good service
+FDB000728,ORD001837,5,Delivery was late
+FDB000729,ORD001840,5,Order arrived in good condition
+FDB000730,ORD001841,5,Could be faster
+FDB000731,ORD001843,4,Could be faster
+FDB000732,ORD001849,3,Order arrived in good condition
+FDB000733,ORD001850,5,Good service
+FDB000734,ORD001851,4,Good service
+FDB000735,ORD001853,4,Good service
+FDB000736,ORD001854,5,Delivery was late
+FDB000737,ORD001857,4,Delivery was late
+FDB000738,ORD001859,5,Order arrived in good condition
+FDB000739,ORD001861,5,Delivery was late
+FDB000740,ORD001862,5,Very satisfied
+FDB000741,ORD001863,5,Good service
+FDB000742,ORD001865,5,Delivery was late
+FDB000743,ORD001872,3,Could be faster
+FDB000744,ORD001874,4,Delivery was late
+FDB000745,ORD001882,3,Good service
+FDB000746,ORD001885,5,Delivery was late
+FDB000747,ORD001886,5,Good service
+FDB000748,ORD001887,2,Order arrived in good condition
+FDB000749,ORD001888,4,Good service
+FDB000750,ORD001890,4,Could be faster
+FDB000751,ORD001894,5,Good service
+FDB000752,ORD001895,4,Could be faster
+FDB000753,ORD001896,4,Very satisfied
+FDB000754,ORD001899,5,Order arrived in good condition
+FDB000755,ORD001901,3,Could be faster
+FDB000756,ORD001903,3,Good service
+FDB000757,ORD001912,5,Delivery was late
+FDB000758,ORD001913,5,Very satisfied
+FDB000759,ORD001915,5,Could be faster
+FDB000760,ORD001916,4,Delivery was late
+FDB000761,ORD001919,4,Good service
+FDB000762,ORD001920,4,Good service
+FDB000763,ORD001921,3,Good service
+FDB000764,ORD001922,5,Good service
+FDB000765,ORD001923,4,Order arrived in good condition
+FDB000766,ORD001924,5,Delivery was late
+FDB000767,ORD001927,5,Good service
+FDB000768,ORD001929,3,Delivery was late
+FDB000769,ORD001930,2,Good service
+FDB000770,ORD001933,2,Good service
+FDB000771,ORD001934,2,Good service
+FDB000772,ORD001938,3,Order arrived in good condition
+FDB000773,ORD001939,5,Order arrived in good condition
+FDB000774,ORD001946,3,Order arrived in good condition
+FDB000775,ORD001948,5,Very satisfied
+FDB000776,ORD001953,4,Could be faster
+FDB000777,ORD001954,4,Could be faster
+FDB000778,ORD001958,4,Very satisfied
+FDB000779,ORD001963,1,Very satisfied
+FDB000780,ORD001965,5,Good service
+FDB000781,ORD001970,5,Very satisfied
+FDB000782,ORD001971,3,Order arrived in good condition
+FDB000783,ORD001972,3,Delivery was late
+FDB000784,ORD001975,5,Order arrived in good condition
+FDB000785,ORD001977,5,Good service
+FDB000786,ORD001978,5,Could be faster
+FDB000787,ORD001982,5,Could be faster
+FDB000788,ORD001985,5,Very satisfied
+FDB000789,ORD001986,5,Could be faster
+FDB000790,ORD001990,1,Order arrived in good condition
+FDB000791,ORD001993,2,Delivery was late
+FDB000792,ORD001996,5,Order arrived in good condition
+FDB000793,ORD001997,5,Order arrived in good condition
+FDB000794,ORD002000,4,Delivery was late
+FDB000795,ORD002002,4,Could be faster
+FDB000796,ORD002005,2,Could be faster
+FDB000797,ORD002011,2,Delivery was late
+FDB000798,ORD002013,4,Very satisfied
+FDB000799,ORD002014,5,Order arrived in good condition
+FDB000800,ORD002017,5,Very satisfied
+FDB000801,ORD002018,5,Order arrived in good condition
+FDB000802,ORD002026,5,Order arrived in good condition
+FDB000803,ORD002032,5,Very satisfied
+FDB000804,ORD002035,5,Very satisfied
+FDB000805,ORD002037,5,Good service
+FDB000806,ORD002043,3,Order arrived in good condition
+FDB000807,ORD002048,3,Good service
+FDB000808,ORD002049,3,Could be faster
+FDB000809,ORD002052,5,Good service
+FDB000810,ORD002054,5,Order arrived in good condition
+FDB000811,ORD002057,2,Very satisfied
+FDB000812,ORD002059,1,Could be faster
+FDB000813,ORD002061,5,Order arrived in good condition
+FDB000814,ORD002062,5,Good service
+FDB000815,ORD002064,5,Very satisfied
+FDB000816,ORD002065,5,Good service
+FDB000817,ORD002068,5,Could be faster
+FDB000818,ORD002070,4,Could be faster
+FDB000819,ORD002071,5,Very satisfied
+FDB000820,ORD002072,4,Delivery was late
+FDB000821,ORD002073,2,Good service
+FDB000822,ORD002078,5,Very satisfied
+FDB000823,ORD002083,4,Good service
+FDB000824,ORD002087,5,Could be faster
+FDB000825,ORD002089,1,Order arrived in good condition
+FDB000826,ORD002094,5,Good service
+FDB000827,ORD002098,4,Delivery was late
+FDB000828,ORD002100,3,Could be faster
+FDB000829,ORD002105,5,Good service
+FDB000830,ORD002106,4,Delivery was late
+FDB000831,ORD002110,5,Order arrived in good condition
+FDB000832,ORD002124,5,Could be faster
+FDB000833,ORD002125,5,Good service
+FDB000834,ORD002127,3,Delivery was late
+FDB000835,ORD002129,4,Order arrived in good condition
+FDB000836,ORD002131,5,Could be faster
+FDB000837,ORD002132,4,Order arrived in good condition
+FDB000838,ORD002133,5,Very satisfied
+FDB000839,ORD002134,3,Good service
+FDB000840,ORD002135,4,Very satisfied
+FDB000841,ORD002136,4,Order arrived in good condition
+FDB000842,ORD002141,3,Order arrived in good condition
+FDB000843,ORD002143,2,Very satisfied
+FDB000844,ORD002144,2,Good service
+FDB000845,ORD002146,5,Good service
+FDB000846,ORD002148,5,Very satisfied
+FDB000847,ORD002150,4,Very satisfied
+FDB000848,ORD002152,5,Delivery was late
+FDB000849,ORD002156,1,Delivery was late
+FDB000850,ORD002160,5,Delivery was late
+FDB000851,ORD002162,5,Order arrived in good condition
+FDB000852,ORD002165,5,Order arrived in good condition
+FDB000853,ORD002168,5,Delivery was late
+FDB000854,ORD002175,5,Good service
+FDB000855,ORD002178,5,Good service
+FDB000856,ORD002180,5,Delivery was late
+FDB000857,ORD002183,5,Order arrived in good condition
+FDB000858,ORD002184,4,Order arrived in good condition
+FDB000859,ORD002186,4,Could be faster
+FDB000860,ORD002189,5,Delivery was late
+FDB000861,ORD002191,4,Delivery was late
+FDB000862,ORD002192,3,Delivery was late
+FDB000863,ORD002202,5,Good service
+FDB000864,ORD002205,5,Good service
+FDB000865,ORD002206,4,Could be faster
+FDB000866,ORD002207,5,Order arrived in good condition
+FDB000867,ORD002208,3,Delivery was late
+FDB000868,ORD002210,5,Very satisfied
+FDB000869,ORD002214,4,Good service
+FDB000870,ORD002215,5,Delivery was late
+FDB000871,ORD002216,3,Delivery was late
+FDB000872,ORD002219,4,Good service
+FDB000873,ORD002222,4,Good service
+FDB000874,ORD002225,1,Very satisfied
+FDB000875,ORD002229,5,Very satisfied
+FDB000876,ORD002232,4,Order arrived in good condition
+FDB000877,ORD002237,4,Very satisfied
+FDB000878,ORD002240,5,Could be faster
+FDB000879,ORD002241,4,Could be faster
+FDB000880,ORD002242,5,Order arrived in good condition
+FDB000881,ORD002245,4,Could be faster
+FDB000882,ORD002248,4,Order arrived in good condition
+FDB000883,ORD002251,5,Delivery was late
+FDB000884,ORD002252,3,Delivery was late
+FDB000885,ORD002259,2,Very satisfied
+FDB000886,ORD002262,5,Very satisfied
+FDB000887,ORD002265,5,Good service
+FDB000888,ORD002266,4,Delivery was late
+FDB000889,ORD002269,4,Delivery was late
+FDB000890,ORD002272,5,Delivery was late
+FDB000891,ORD002278,5,Very satisfied
+FDB000892,ORD002280,5,Could be faster
+FDB000893,ORD002286,4,Good service
+FDB000894,ORD002288,4,Could be faster
+FDB000895,ORD002289,5,Order arrived in good condition
+FDB000896,ORD002292,4,Order arrived in good condition
+FDB000897,ORD002296,5,Good service
+FDB000898,ORD002297,4,Very satisfied
+FDB000899,ORD002300,5,Very satisfied
+FDB000900,ORD002305,5,Order arrived in good condition
+FDB000901,ORD002310,2,Could be faster
+FDB000902,ORD002311,4,Delivery was late
+FDB000903,ORD002312,5,Delivery was late
+FDB000904,ORD002315,4,Delivery was late
+FDB000905,ORD002316,3,Order arrived in good condition
+FDB000906,ORD002318,3,Very satisfied
+FDB000907,ORD002319,5,Very satisfied
+FDB000908,ORD002324,4,Good service
+FDB000909,ORD002329,1,Good service
+FDB000910,ORD002331,5,Order arrived in good condition
+FDB000911,ORD002335,5,Good service
+FDB000912,ORD002336,5,Could be faster
+FDB000913,ORD002339,4,Order arrived in good condition
+FDB000914,ORD002341,5,Order arrived in good condition
+FDB000915,ORD002343,2,Delivery was late
+FDB000916,ORD002344,5,Order arrived in good condition
+FDB000917,ORD002348,5,Order arrived in good condition
+FDB000918,ORD002354,5,Very satisfied
+FDB000919,ORD002358,5,Good service
+FDB000920,ORD002361,4,Order arrived in good condition
+FDB000921,ORD002365,3,Very satisfied
+FDB000922,ORD002369,5,Could be faster
+FDB000923,ORD002377,5,Very satisfied
+FDB000924,ORD002386,5,Delivery was late
+FDB000925,ORD002391,5,Order arrived in good condition
+FDB000926,ORD002392,3,Delivery was late
+FDB000927,ORD002397,5,Could be faster
+FDB000928,ORD002400,2,Good service
+FDB000929,ORD002401,5,Delivery was late
+FDB000930,ORD002405,4,Good service
+FDB000931,ORD002406,5,Good service
+FDB000932,ORD002407,5,Could be faster
+FDB000933,ORD002410,5,Delivery was late
+FDB000934,ORD002414,5,Very satisfied
+FDB000935,ORD002417,2,Could be faster
+FDB000936,ORD002420,5,Delivery was late
+FDB000937,ORD002421,5,Very satisfied
+FDB000938,ORD002423,1,Could be faster
+FDB000939,ORD002426,2,Delivery was late
+FDB000940,ORD002429,2,Could be faster
+FDB000941,ORD002430,5,Order arrived in good condition
+FDB000942,ORD002431,5,Delivery was late
+FDB000943,ORD002432,4,Delivery was late
+FDB000944,ORD002435,5,Could be faster
+FDB000945,ORD002438,5,Order arrived in good condition
+FDB000946,ORD002439,5,Delivery was late
+FDB000947,ORD002440,3,Good service
+FDB000948,ORD002441,4,Could be faster
+FDB000949,ORD002442,3,Good service
+FDB000950,ORD002446,4,Very satisfied
+FDB000951,ORD002448,5,Good service
+FDB000952,ORD002451,4,Very satisfied
+FDB000953,ORD002452,1,Could be faster
+FDB000954,ORD002455,5,Delivery was late
+FDB000955,ORD002456,4,Could be faster
+FDB000956,ORD002457,5,Very satisfied
+FDB000957,ORD002461,5,Very satisfied
+FDB000958,ORD002467,4,Very satisfied
+FDB000959,ORD002471,3,Order arrived in good condition
+FDB000960,ORD002475,4,Delivery was late
+FDB000961,ORD002478,4,Very satisfied
+FDB000962,ORD002479,3,Good service
+FDB000963,ORD002482,3,Order arrived in good condition
+FDB000964,ORD002489,3,Could be faster
+FDB000965,ORD002491,5,Order arrived in good condition
+FDB000966,ORD002494,3,Very satisfied
+FDB000967,ORD002495,1,Delivery was late
+FDB000968,ORD002496,4,Delivery was late
+FDB000969,ORD002497,4,Good service
+FDB000970,ORD002499,5,Very satisfied
+FDB000971,ORD002500,1,Very satisfied
+FDB000972,ORD002501,3,Order arrived in good condition
+FDB000973,ORD002504,4,Could be faster
+FDB000974,ORD002505,5,Very satisfied
+FDB000975,ORD002508,2,Very satisfied
+FDB000976,ORD002511,5,Could be faster
+FDB000977,ORD002514,5,Very satisfied
+FDB000978,ORD002528,3,Good service
+FDB000979,ORD002529,1,Delivery was late
+FDB000980,ORD002530,5,Very satisfied
+FDB000981,ORD002539,5,Very satisfied
+FDB000982,ORD002540,5,Could be faster
+FDB000983,ORD002541,4,Good service
+FDB000984,ORD002542,4,Order arrived in good condition
+FDB000985,ORD002546,5,Very satisfied
+FDB000986,ORD002547,5,Delivery was late
+FDB000987,ORD002552,4,Good service
+FDB000988,ORD002553,4,Good service
+FDB000989,ORD002557,5,Delivery was late
+FDB000990,ORD002558,5,Good service
+FDB000991,ORD002562,5,Very satisfied
+FDB000992,ORD002563,4,Could be faster
+FDB000993,ORD002566,4,Could be faster
+FDB000994,ORD002567,4,Delivery was late
+FDB000995,ORD002569,4,Very satisfied
+FDB000996,ORD002571,4,Could be faster
+FDB000997,ORD002577,4,Order arrived in good condition
+FDB000998,ORD002579,5,Good service
+FDB000999,ORD002580,4,Order arrived in good condition
+FDB001000,ORD002591,2,Very satisfied
+FDB001001,ORD002594,5,Good service
+FDB001002,ORD002595,5,Very satisfied
+FDB001003,ORD002599,4,Could be faster
+FDB001004,ORD002602,5,Could be faster
+FDB001005,ORD002603,4,Could be faster
+FDB001006,ORD002604,5,Good service
+FDB001007,ORD002605,5,Could be faster
+FDB001008,ORD002607,2,Very satisfied
+FDB001009,ORD002611,4,Could be faster
+FDB001010,ORD002613,5,Good service
+FDB001011,ORD002616,2,Very satisfied
+FDB001012,ORD002618,5,Good service
+FDB001013,ORD002619,5,Delivery was late
+FDB001014,ORD002620,2,Delivery was late
+FDB001015,ORD002621,1,Delivery was late
+FDB001016,ORD002623,5,Could be faster
+FDB001017,ORD002629,4,Good service
+FDB001018,ORD002630,5,Very satisfied
+FDB001019,ORD002636,4,Could be faster
+FDB001020,ORD002637,5,Good service
+FDB001021,ORD002639,5,Order arrived in good condition
+FDB001022,ORD002641,5,Very satisfied
+FDB001023,ORD002643,4,Very satisfied
+FDB001024,ORD002646,4,Could be faster
+FDB001025,ORD002647,4,Could be faster
+FDB001026,ORD002648,4,Could be faster
+FDB001027,ORD002650,5,Delivery was late
+FDB001028,ORD002651,3,Delivery was late
+FDB001029,ORD002657,5,Delivery was late
+FDB001030,ORD002659,5,Very satisfied
+FDB001031,ORD002660,5,Delivery was late
+FDB001032,ORD002662,4,Order arrived in good condition
+FDB001033,ORD002663,3,Order arrived in good condition
+FDB001034,ORD002673,4,Delivery was late
+FDB001035,ORD002674,4,Order arrived in good condition
+FDB001036,ORD002676,5,Order arrived in good condition
+FDB001037,ORD002677,5,Good service
+FDB001038,ORD002678,5,Order arrived in good condition
+FDB001039,ORD002679,4,Very satisfied
+FDB001040,ORD002683,4,Delivery was late
+FDB001041,ORD002686,5,Delivery was late
+FDB001042,ORD002690,5,Delivery was late
+FDB001043,ORD002693,5,Good service
+FDB001044,ORD002695,4,Good service
+FDB001045,ORD002696,3,Could be faster
+FDB001046,ORD002698,2,Order arrived in good condition
+FDB001047,ORD002700,5,Delivery was late
+FDB001048,ORD002701,5,Delivery was late
+FDB001049,ORD002702,5,Good service
+FDB001050,ORD002703,5,Could be faster
+FDB001051,ORD002704,2,Very satisfied
+FDB001052,ORD002706,5,Good service
+FDB001053,ORD002708,5,Could be faster
+FDB001054,ORD002718,1,Could be faster
+FDB001055,ORD002720,3,Very satisfied
+FDB001056,ORD002723,5,Could be faster
+FDB001057,ORD002724,4,Good service
+FDB001058,ORD002725,5,Very satisfied
+FDB001059,ORD002726,5,Order arrived in good condition
+FDB001060,ORD002727,4,Delivery was late
+FDB001061,ORD002728,4,Order arrived in good condition
+FDB001062,ORD002729,5,Delivery was late
+FDB001063,ORD002731,3,Could be faster
+FDB001064,ORD002734,5,Good service
+FDB001065,ORD002736,3,Could be faster
+FDB001066,ORD002737,3,Good service
+FDB001067,ORD002738,5,Delivery was late
+FDB001068,ORD002742,5,Very satisfied
+FDB001069,ORD002743,4,Order arrived in good condition
+FDB001070,ORD002744,1,Very satisfied
+FDB001071,ORD002746,5,Good service
+FDB001072,ORD002752,4,Very satisfied
+FDB001073,ORD002758,5,Good service
+FDB001074,ORD002765,4,Could be faster
+FDB001075,ORD002775,5,Very satisfied
+FDB001076,ORD002776,3,Very satisfied
+FDB001077,ORD002777,5,Order arrived in good condition
+FDB001078,ORD002780,3,Very satisfied
+FDB001079,ORD002783,4,Delivery was late
+FDB001080,ORD002784,4,Could be faster
+FDB001081,ORD002785,4,Good service
+FDB001082,ORD002787,4,Good service
+FDB001083,ORD002794,4,Order arrived in good condition
+FDB001084,ORD002796,5,Order arrived in good condition
+FDB001085,ORD002797,4,Order arrived in good condition
+FDB001086,ORD002798,3,Very satisfied
+FDB001087,ORD002800,2,Order arrived in good condition
+FDB001088,ORD002803,5,Order arrived in good condition
+FDB001089,ORD002804,4,Could be faster
+FDB001090,ORD002805,4,Very satisfied
+FDB001091,ORD002806,4,Very satisfied
+FDB001092,ORD002808,5,Very satisfied
+FDB001093,ORD002810,1,Delivery was late
+FDB001094,ORD002812,5,Very satisfied
+FDB001095,ORD002815,4,Good service
+FDB001096,ORD002816,1,Good service
+FDB001097,ORD002821,2,Good service
+FDB001098,ORD002823,4,Could be faster
+FDB001099,ORD002824,2,Very satisfied
+FDB001100,ORD002826,4,Very satisfied
+FDB001101,ORD002827,4,Order arrived in good condition
+FDB001102,ORD002838,4,Delivery was late
+FDB001103,ORD002840,4,Could be faster
+FDB001104,ORD002845,4,Order arrived in good condition
+FDB001105,ORD002847,5,Could be faster
+FDB001106,ORD002854,2,Good service
+FDB001107,ORD002858,5,Very satisfied
+FDB001108,ORD002864,4,Very satisfied
+FDB001109,ORD002867,5,Good service
+FDB001110,ORD002868,3,Order arrived in good condition
+FDB001111,ORD002870,4,Could be faster
+FDB001112,ORD002872,5,Good service
+FDB001113,ORD002873,5,Order arrived in good condition
+FDB001114,ORD002874,3,Order arrived in good condition
+FDB001115,ORD002877,5,Order arrived in good condition
+FDB001116,ORD002879,5,Could be faster
+FDB001117,ORD002880,5,Good service
+FDB001118,ORD002882,4,Delivery was late
+FDB001119,ORD002884,4,Very satisfied
+FDB001120,ORD002885,5,Delivery was late
+FDB001121,ORD002886,4,Good service
+FDB001122,ORD002888,3,Order arrived in good condition
+FDB001123,ORD002896,5,Order arrived in good condition
+FDB001124,ORD002897,5,Very satisfied
+FDB001125,ORD002898,1,Order arrived in good condition
+FDB001126,ORD002899,5,Order arrived in good condition
+FDB001127,ORD002900,5,Order arrived in good condition
+FDB001128,ORD002906,5,Order arrived in good condition
+FDB001129,ORD002909,4,Could be faster
+FDB001130,ORD002910,5,Could be faster
+FDB001131,ORD002911,4,Order arrived in good condition
+FDB001132,ORD002912,5,Delivery was late
+FDB001133,ORD002914,3,Order arrived in good condition
+FDB001134,ORD002915,4,Very satisfied
+FDB001135,ORD002917,5,Order arrived in good condition
+FDB001136,ORD002920,4,Good service
+FDB001137,ORD002923,2,Very satisfied
+FDB001138,ORD002924,2,Order arrived in good condition
+FDB001139,ORD002926,1,Order arrived in good condition
+FDB001140,ORD002931,5,Good service
+FDB001141,ORD002933,4,Good service
+FDB001142,ORD002934,5,Delivery was late
+FDB001143,ORD002935,5,Good service
+FDB001144,ORD002939,5,Could be faster
+FDB001145,ORD002941,5,Order arrived in good condition
+FDB001146,ORD002942,5,Delivery was late
+FDB001147,ORD002943,5,Order arrived in good condition
+FDB001148,ORD002947,2,Delivery was late
+FDB001149,ORD002948,2,Could be faster
+FDB001150,ORD002949,3,Could be faster
+FDB001151,ORD002950,2,Good service
+FDB001152,ORD002953,4,Very satisfied
+FDB001153,ORD002956,5,Could be faster
+FDB001154,ORD002958,4,Delivery was late
+FDB001155,ORD002961,5,Delivery was late
+FDB001156,ORD002962,4,Very satisfied
+FDB001157,ORD002963,4,Very satisfied
+FDB001158,ORD002965,4,Delivery was late
+FDB001159,ORD002973,2,Order arrived in good condition
+FDB001160,ORD002976,3,Could be faster
+FDB001161,ORD002978,2,Very satisfied
+FDB001162,ORD002979,5,Order arrived in good condition
+FDB001163,ORD002980,4,Order arrived in good condition
+FDB001164,ORD002982,5,Very satisfied
+FDB001165,ORD002988,4,Good service
+FDB001166,ORD002989,5,Delivery was late
+FDB001167,ORD002992,4,Delivery was late
+FDB001168,ORD002993,5,Could be faster
+FDB001169,ORD002994,2,Could be faster
+FDB001170,ORD002997,4,Good service
+FDB001171,ORD002998,4,Good service
+FDB001172,ORD003003,5,Very satisfied
+FDB001173,ORD003005,2,Order arrived in good condition
+FDB001174,ORD003006,4,Could be faster
+FDB001175,ORD003010,5,Very satisfied
+FDB001176,ORD003013,5,Could be faster
+FDB001177,ORD003015,5,Very satisfied
+FDB001178,ORD003016,3,Order arrived in good condition
+FDB001179,ORD003019,5,Good service
+FDB001180,ORD003020,5,Delivery was late
+FDB001181,ORD003021,4,Delivery was late
+FDB001182,ORD003023,3,Could be faster
+FDB001183,ORD003024,3,Good service
+FDB001184,ORD003025,5,Could be faster
+FDB001185,ORD003027,4,Very satisfied
+FDB001186,ORD003029,4,Good service
+FDB001187,ORD003031,5,Good service
+FDB001188,ORD003032,5,Very satisfied
+FDB001189,ORD003034,5,Very satisfied
+FDB001190,ORD003036,5,Good service
+FDB001191,ORD003038,3,Good service
+FDB001192,ORD003039,2,Very satisfied
+FDB001193,ORD003040,2,Order arrived in good condition
+FDB001194,ORD003044,4,Very satisfied
+FDB001195,ORD003047,5,Very satisfied
+FDB001196,ORD003048,5,Good service
+FDB001197,ORD003049,2,Could be faster
+FDB001198,ORD003050,5,Order arrived in good condition
+FDB001199,ORD003051,5,Delivery was late
+FDB001200,ORD003052,3,Good service
+FDB001201,ORD003053,5,Order arrived in good condition
+FDB001202,ORD003054,4,Delivery was late
+FDB001203,ORD003055,4,Good service
+FDB001204,ORD003059,5,Very satisfied
+FDB001205,ORD003060,4,Very satisfied
+FDB001206,ORD003061,2,Could be faster
+FDB001207,ORD003063,5,Delivery was late
+FDB001208,ORD003068,5,Could be faster
+FDB001209,ORD003069,5,Delivery was late
+FDB001210,ORD003072,3,Very satisfied
+FDB001211,ORD003073,5,Could be faster
+FDB001212,ORD003075,5,Delivery was late
+FDB001213,ORD003083,5,Good service
+FDB001214,ORD003086,3,Very satisfied
+FDB001215,ORD003088,5,Could be faster
+FDB001216,ORD003089,5,Order arrived in good condition
+FDB001217,ORD003095,5,Very satisfied
+FDB001218,ORD003098,5,Order arrived in good condition
+FDB001219,ORD003100,4,Good service
+FDB001220,ORD003101,4,Could be faster
+FDB001221,ORD003103,5,Good service
+FDB001222,ORD003105,5,Good service
+FDB001223,ORD003108,5,Order arrived in good condition
+FDB001224,ORD003109,4,Order arrived in good condition
+FDB001225,ORD003112,5,Good service
+FDB001226,ORD003114,5,Delivery was late
+FDB001227,ORD003116,4,Order arrived in good condition
+FDB001228,ORD003117,5,Delivery was late
+FDB001229,ORD003118,4,Order arrived in good condition
+FDB001230,ORD003119,5,Delivery was late
+FDB001231,ORD003120,5,Good service
+FDB001232,ORD003125,5,Good service
+FDB001233,ORD003126,5,Good service
+FDB001234,ORD003130,3,Good service
+FDB001235,ORD003132,1,Delivery was late
+FDB001236,ORD003138,5,Delivery was late
+FDB001237,ORD003140,4,Delivery was late
+FDB001238,ORD003143,2,Order arrived in good condition
+FDB001239,ORD003146,4,Delivery was late
+FDB001240,ORD003148,5,Very satisfied
+FDB001241,ORD003149,5,Good service
+FDB001242,ORD003150,5,Good service
+FDB001243,ORD003156,2,Very satisfied
+FDB001244,ORD003159,4,Delivery was late
+FDB001245,ORD003161,4,Good service
+FDB001246,ORD003164,5,Good service
+FDB001247,ORD003165,4,Could be faster
+FDB001248,ORD003177,2,Order arrived in good condition
+FDB001249,ORD003178,4,Very satisfied
+FDB001250,ORD003181,3,Good service
+FDB001251,ORD003182,5,Delivery was late
+FDB001252,ORD003183,4,Could be faster
+FDB001253,ORD003187,5,Very satisfied
+FDB001254,ORD003190,4,Order arrived in good condition
+FDB001255,ORD003197,5,Could be faster
+FDB001256,ORD003198,5,Delivery was late
+FDB001257,ORD003201,5,Good service
+FDB001258,ORD003202,5,Could be faster
+FDB001259,ORD003203,3,Delivery was late
+FDB001260,ORD003206,5,Good service
+FDB001261,ORD003208,5,Good service
+FDB001262,ORD003209,5,Good service
+FDB001263,ORD003210,2,Very satisfied
+FDB001264,ORD003211,2,Very satisfied
+FDB001265,ORD003216,5,Very satisfied
+FDB001266,ORD003222,5,Order arrived in good condition
+FDB001267,ORD003223,5,Order arrived in good condition
+FDB001268,ORD003224,5,Good service
+FDB001269,ORD003226,3,Order arrived in good condition
+FDB001270,ORD003229,5,Good service
+FDB001271,ORD003233,5,Good service
+FDB001272,ORD003235,4,Delivery was late
+FDB001273,ORD003236,4,Could be faster
+FDB001274,ORD003238,4,Could be faster
+FDB001275,ORD003239,3,Could be faster
+FDB001276,ORD003242,4,Could be faster
+FDB001277,ORD003244,3,Could be faster
+FDB001278,ORD003245,5,Very satisfied
+FDB001279,ORD003246,4,Good service
+FDB001280,ORD003247,4,Delivery was late
+FDB001281,ORD003250,3,Order arrived in good condition
+FDB001282,ORD003252,5,Good service
+FDB001283,ORD003256,5,Could be faster
+FDB001284,ORD003259,2,Good service
+FDB001285,ORD003263,2,Very satisfied
+FDB001286,ORD003265,2,Delivery was late
+FDB001287,ORD003266,5,Very satisfied
+FDB001288,ORD003267,1,Good service
+FDB001289,ORD003277,4,Delivery was late
+FDB001290,ORD003278,2,Order arrived in good condition
+FDB001291,ORD003282,5,Delivery was late
+FDB001292,ORD003283,5,Good service
+FDB001293,ORD003290,5,Very satisfied
+FDB001294,ORD003291,5,Could be faster
+FDB001295,ORD003295,1,Good service
+FDB001296,ORD003296,5,Good service
+FDB001297,ORD003300,2,Delivery was late
+FDB001298,ORD003302,5,Order arrived in good condition
+FDB001299,ORD003304,4,Good service
+FDB001300,ORD003305,4,Good service
+FDB001301,ORD003306,5,Delivery was late
+FDB001302,ORD003307,4,Order arrived in good condition
+FDB001303,ORD003310,4,Could be faster
+FDB001304,ORD003313,4,Order arrived in good condition
+FDB001305,ORD003316,4,Could be faster
+FDB001306,ORD003320,4,Good service
+FDB001307,ORD003323,5,Delivery was late
+FDB001308,ORD003324,3,Could be faster
+FDB001309,ORD003326,4,Delivery was late
+FDB001310,ORD003328,5,Very satisfied
+FDB001311,ORD003330,5,Very satisfied
+FDB001312,ORD003334,5,Very satisfied
+FDB001313,ORD003336,2,Could be faster
+FDB001314,ORD003338,5,Could be faster
+FDB001315,ORD003340,2,Could be faster
+FDB001316,ORD003341,5,Delivery was late
+FDB001317,ORD003342,5,Delivery was late
+FDB001318,ORD003347,5,Delivery was late
+FDB001319,ORD003348,5,Very satisfied
+FDB001320,ORD003352,5,Very satisfied
+FDB001321,ORD003355,5,Order arrived in good condition
+FDB001322,ORD003356,5,Order arrived in good condition
+FDB001323,ORD003358,5,Could be faster
+FDB001324,ORD003362,5,Order arrived in good condition
+FDB001325,ORD003365,5,Delivery was late
+FDB001326,ORD003366,4,Could be faster
+FDB001327,ORD003367,5,Could be faster
+FDB001328,ORD003369,5,Delivery was late
+FDB001329,ORD003370,3,Delivery was late
+FDB001330,ORD003371,4,Very satisfied
+FDB001331,ORD003378,5,Good service
+FDB001332,ORD003379,4,Good service
+FDB001333,ORD003381,4,Could be faster
+FDB001334,ORD003382,5,Could be faster
+FDB001335,ORD003384,4,Could be faster
+FDB001336,ORD003387,2,Order arrived in good condition
+FDB001337,ORD003389,4,Could be faster
+FDB001338,ORD003391,5,Could be faster
+FDB001339,ORD003392,4,Could be faster
+FDB001340,ORD003394,5,Order arrived in good condition
+FDB001341,ORD003395,4,Good service
+FDB001342,ORD003396,5,Could be faster
+FDB001343,ORD003397,4,Delivery was late
+FDB001344,ORD003401,4,Very satisfied
+FDB001345,ORD003407,3,Very satisfied
+FDB001346,ORD003408,4,Could be faster
+FDB001347,ORD003411,4,Order arrived in good condition
+FDB001348,ORD003412,4,Order arrived in good condition
+FDB001349,ORD003415,5,Delivery was late
+FDB001350,ORD003416,4,Very satisfied
+FDB001351,ORD003418,4,Order arrived in good condition
+FDB001352,ORD003429,1,Order arrived in good condition
+FDB001353,ORD003433,5,Order arrived in good condition
+FDB001354,ORD003437,1,Delivery was late
+FDB001355,ORD003438,5,Order arrived in good condition
+FDB001356,ORD003441,5,Delivery was late
+FDB001357,ORD003447,3,Delivery was late
+FDB001358,ORD003448,3,Could be faster
+FDB001359,ORD003449,4,Delivery was late
+FDB001360,ORD003454,1,Very satisfied
+FDB001361,ORD003458,5,Delivery was late
+FDB001362,ORD003460,4,Very satisfied
+FDB001363,ORD003461,4,Order arrived in good condition
+FDB001364,ORD003463,2,Delivery was late
+FDB001365,ORD003473,4,Very satisfied
+FDB001366,ORD003477,5,Order arrived in good condition
+FDB001367,ORD003479,5,Order arrived in good condition
+FDB001368,ORD003482,2,Good service
+FDB001369,ORD003485,4,Order arrived in good condition
+FDB001370,ORD003486,5,Delivery was late
+FDB001371,ORD003488,5,Very satisfied
+FDB001372,ORD003489,4,Could be faster
+FDB001373,ORD003490,5,Very satisfied
+FDB001374,ORD003491,4,Could be faster
+FDB001375,ORD003495,4,Good service
+FDB001376,ORD003501,3,Delivery was late
+FDB001377,ORD003508,4,Could be faster
+FDB001378,ORD003511,4,Delivery was late
+FDB001379,ORD003513,5,Very satisfied
+FDB001380,ORD003515,4,Good service
+FDB001381,ORD003517,5,Good service
+FDB001382,ORD003519,5,Order arrived in good condition
+FDB001383,ORD003521,5,Order arrived in good condition
+FDB001384,ORD003522,5,Order arrived in good condition
+FDB001385,ORD003523,5,Very satisfied
+FDB001386,ORD003525,4,Delivery was late
+FDB001387,ORD003526,5,Good service
+FDB001388,ORD003529,5,Very satisfied
+FDB001389,ORD003531,4,Good service
+FDB001390,ORD003532,5,Order arrived in good condition
+FDB001391,ORD003536,2,Very satisfied
+FDB001392,ORD003538,1,Order arrived in good condition
+FDB001393,ORD003540,4,Order arrived in good condition
+FDB001394,ORD003542,4,Very satisfied
+FDB001395,ORD003543,4,Very satisfied
+FDB001396,ORD003545,3,Delivery was late
+FDB001397,ORD003547,5,Could be faster
+FDB001398,ORD003548,2,Order arrived in good condition
+FDB001399,ORD003552,3,Could be faster
+FDB001400,ORD003553,3,Order arrived in good condition
+FDB001401,ORD003554,4,Delivery was late
+FDB001402,ORD003563,3,Could be faster
+FDB001403,ORD003564,5,Delivery was late
+FDB001404,ORD003567,5,Could be faster
+FDB001405,ORD003569,2,Delivery was late
+FDB001406,ORD003573,5,Order arrived in good condition
+FDB001407,ORD003574,5,Could be faster
+FDB001408,ORD003576,5,Very satisfied
+FDB001409,ORD003577,3,Good service
+FDB001410,ORD003579,4,Good service
+FDB001411,ORD003581,5,Good service
+FDB001412,ORD003583,4,Very satisfied
+FDB001413,ORD003584,4,Could be faster
+FDB001414,ORD003591,5,Very satisfied
+FDB001415,ORD003593,3,Order arrived in good condition
+FDB001416,ORD003596,5,Order arrived in good condition
+FDB001417,ORD003598,5,Could be faster
+FDB001418,ORD003599,5,Very satisfied
+FDB001419,ORD003600,1,Delivery was late
+FDB001420,ORD003603,5,Very satisfied
+FDB001421,ORD003604,5,Order arrived in good condition
+FDB001422,ORD003607,4,Delivery was late
+FDB001423,ORD003608,4,Could be faster
+FDB001424,ORD003610,3,Very satisfied
+FDB001425,ORD003612,5,Very satisfied
+FDB001426,ORD003619,5,Order arrived in good condition
+FDB001427,ORD003620,4,Very satisfied
+FDB001428,ORD003621,5,Good service
+FDB001429,ORD003622,5,Good service
+FDB001430,ORD003623,4,Good service
+FDB001431,ORD003626,4,Very satisfied
+FDB001432,ORD003630,4,Delivery was late
+FDB001433,ORD003637,5,Delivery was late
+FDB001434,ORD003638,2,Order arrived in good condition
+FDB001435,ORD003641,4,Could be faster
+FDB001436,ORD003642,5,Order arrived in good condition
+FDB001437,ORD003643,4,Could be faster
+FDB001438,ORD003646,4,Very satisfied
+FDB001439,ORD003647,4,Order arrived in good condition
+FDB001440,ORD003650,3,Order arrived in good condition
+FDB001441,ORD003651,3,Order arrived in good condition
+FDB001442,ORD003657,3,Could be faster
+FDB001443,ORD003658,1,Order arrived in good condition
+FDB001444,ORD003661,5,Could be faster
+FDB001445,ORD003663,2,Delivery was late
+FDB001446,ORD003664,4,Could be faster
+FDB001447,ORD003666,4,Good service
+FDB001448,ORD003669,4,Could be faster
+FDB001449,ORD003671,5,Very satisfied
+FDB001450,ORD003672,2,Could be faster
+FDB001451,ORD003675,4,Could be faster
+FDB001452,ORD003676,5,Good service
+FDB001453,ORD003678,2,Order arrived in good condition
+FDB001454,ORD003679,3,Order arrived in good condition
+FDB001455,ORD003680,5,Good service
+FDB001456,ORD003683,5,Good service
+FDB001457,ORD003684,4,Good service
+FDB001458,ORD003685,4,Good service
+FDB001459,ORD003686,5,Order arrived in good condition
+FDB001460,ORD003687,4,Order arrived in good condition
+FDB001461,ORD003690,5,Good service
+FDB001462,ORD003691,3,Good service
+FDB001463,ORD003703,3,Order arrived in good condition
+FDB001464,ORD003704,4,Could be faster
+FDB001465,ORD003705,4,Delivery was late
+FDB001466,ORD003706,4,Could be faster
+FDB001467,ORD003707,3,Order arrived in good condition
+FDB001468,ORD003711,5,Order arrived in good condition
+FDB001469,ORD003715,5,Could be faster
+FDB001470,ORD003716,5,Order arrived in good condition
+FDB001471,ORD003719,4,Could be faster
+FDB001472,ORD003720,4,Delivery was late
+FDB001473,ORD003721,5,Good service
+FDB001474,ORD003722,5,Good service
+FDB001475,ORD003724,4,Good service
+FDB001476,ORD003725,5,Delivery was late
+FDB001477,ORD003726,5,Very satisfied
+FDB001478,ORD003729,5,Very satisfied
+FDB001479,ORD003732,3,Delivery was late
+FDB001480,ORD003734,4,Very satisfied
+FDB001481,ORD003741,1,Order arrived in good condition
+FDB001482,ORD003743,5,Very satisfied
+FDB001483,ORD003745,5,Could be faster
+FDB001484,ORD003747,5,Could be faster
+FDB001485,ORD003748,5,Order arrived in good condition
+FDB001486,ORD003755,5,Very satisfied
+FDB001487,ORD003757,5,Order arrived in good condition
+FDB001488,ORD003758,5,Delivery was late
+FDB001489,ORD003759,5,Very satisfied
+FDB001490,ORD003760,4,Order arrived in good condition
+FDB001491,ORD003763,5,Delivery was late
+FDB001492,ORD003765,2,Delivery was late
+FDB001493,ORD003768,4,Delivery was late
+FDB001494,ORD003770,3,Delivery was late
+FDB001495,ORD003775,5,Very satisfied
+FDB001496,ORD003776,3,Good service
+FDB001497,ORD003778,5,Could be faster
+FDB001498,ORD003782,5,Good service
+FDB001499,ORD003784,4,Order arrived in good condition
+FDB001500,ORD003786,4,Could be faster
+FDB001501,ORD003788,4,Very satisfied
+FDB001502,ORD003790,5,Could be faster
+FDB001503,ORD003793,1,Delivery was late
+FDB001504,ORD003795,5,Very satisfied
+FDB001505,ORD003796,5,Good service
+FDB001506,ORD003798,5,Good service
+FDB001507,ORD003799,5,Order arrived in good condition
+FDB001508,ORD003801,5,Could be faster
+FDB001509,ORD003802,5,Good service
+FDB001510,ORD003803,4,Very satisfied
+FDB001511,ORD003804,5,Could be faster
+FDB001512,ORD003805,4,Could be faster
+FDB001513,ORD003806,5,Delivery was late
+FDB001514,ORD003812,4,Very satisfied
+FDB001515,ORD003813,2,Good service
+FDB001516,ORD003817,4,Delivery was late
+FDB001517,ORD003819,5,Could be faster
+FDB001518,ORD003820,4,Very satisfied
+FDB001519,ORD003824,5,Good service
+FDB001520,ORD003826,5,Good service
+FDB001521,ORD003827,5,Order arrived in good condition
+FDB001522,ORD003828,5,Could be faster
+FDB001523,ORD003829,2,Delivery was late
+FDB001524,ORD003833,4,Very satisfied
+FDB001525,ORD003835,4,Good service
+FDB001526,ORD003839,4,Delivery was late
+FDB001527,ORD003843,1,Delivery was late
+FDB001528,ORD003847,5,Could be faster
+FDB001529,ORD003849,3,Order arrived in good condition
+FDB001530,ORD003853,5,Delivery was late
+FDB001531,ORD003856,5,Delivery was late
+FDB001532,ORD003865,5,Could be faster
+FDB001533,ORD003868,5,Order arrived in good condition
+FDB001534,ORD003869,3,Very satisfied
+FDB001535,ORD003874,4,Delivery was late
+FDB001536,ORD003875,5,Very satisfied
+FDB001537,ORD003879,5,Very satisfied
+FDB001538,ORD003882,5,Could be faster
+FDB001539,ORD003884,4,Delivery was late
+FDB001540,ORD003885,5,Good service
+FDB001541,ORD003888,3,Good service
+FDB001542,ORD003889,4,Good service
+FDB001543,ORD003890,5,Order arrived in good condition
+FDB001544,ORD003894,4,Delivery was late
+FDB001545,ORD003895,5,Could be faster
+FDB001546,ORD003897,4,Very satisfied
+FDB001547,ORD003900,4,Very satisfied
+FDB001548,ORD003901,1,Good service
+FDB001549,ORD003902,5,Very satisfied
+FDB001550,ORD003903,4,Could be faster
+FDB001551,ORD003904,3,Good service
+FDB001552,ORD003910,3,Order arrived in good condition
+FDB001553,ORD003912,4,Could be faster
+FDB001554,ORD003913,4,Very satisfied
+FDB001555,ORD003915,4,Delivery was late
+FDB001556,ORD003917,4,Delivery was late
+FDB001557,ORD003918,5,Could be faster
+FDB001558,ORD003921,5,Very satisfied
+FDB001559,ORD003923,1,Delivery was late
+FDB001560,ORD003928,3,Good service
+FDB001561,ORD003930,4,Could be faster
+FDB001562,ORD003931,4,Could be faster
+FDB001563,ORD003932,5,Could be faster
+FDB001564,ORD003937,1,Very satisfied
+FDB001565,ORD003938,1,Very satisfied
+FDB001566,ORD003942,5,Order arrived in good condition
+FDB001567,ORD003945,5,Order arrived in good condition
+FDB001568,ORD003947,3,Good service
+FDB001569,ORD003948,5,Very satisfied
+FDB001570,ORD003953,3,Could be faster
+FDB001571,ORD003956,5,Could be faster
+FDB001572,ORD003957,3,Good service
+FDB001573,ORD003958,4,Could be faster
+FDB001574,ORD003973,4,Delivery was late
+FDB001575,ORD003981,5,Could be faster
+FDB001576,ORD003983,1,Good service
+FDB001577,ORD003984,4,Could be faster
+FDB001578,ORD003986,4,Very satisfied
+FDB001579,ORD003988,4,Could be faster
+FDB001580,ORD003989,3,Delivery was late
+FDB001581,ORD003991,5,Very satisfied
+FDB001582,ORD003992,5,Delivery was late
+FDB001583,ORD003993,5,Good service
+FDB001584,ORD003994,3,Very satisfied
+FDB001585,ORD003995,4,Delivery was late
+FDB001586,ORD004008,2,Could be faster
+FDB001587,ORD004009,4,Good service
+FDB001588,ORD004013,5,Could be faster
+FDB001589,ORD004015,4,Good service
+FDB001590,ORD004017,5,Good service
+FDB001591,ORD004018,4,Very satisfied
+FDB001592,ORD004021,3,Good service
+FDB001593,ORD004028,5,Order arrived in good condition
+FDB001594,ORD004031,5,Good service
+FDB001595,ORD004032,5,Delivery was late
+FDB001596,ORD004040,5,Could be faster
+FDB001597,ORD004043,5,Very satisfied
+FDB001598,ORD004044,4,Very satisfied
+FDB001599,ORD004045,2,Very satisfied
+FDB001600,ORD004048,5,Good service
+FDB001601,ORD004050,2,Good service
+FDB001602,ORD004051,5,Good service
+FDB001603,ORD004054,4,Delivery was late
+FDB001604,ORD004056,4,Good service
+FDB001605,ORD004059,1,Order arrived in good condition
+FDB001606,ORD004060,5,Good service
+FDB001607,ORD004063,5,Order arrived in good condition
+FDB001608,ORD004068,5,Delivery was late
+FDB001609,ORD004073,3,Very satisfied
+FDB001610,ORD004077,5,Delivery was late
+FDB001611,ORD004079,4,Good service
+FDB001612,ORD004083,5,Delivery was late
+FDB001613,ORD004086,3,Delivery was late
+FDB001614,ORD004091,4,Delivery was late
+FDB001615,ORD004092,4,Could be faster
+FDB001616,ORD004093,3,Order arrived in good condition
+FDB001617,ORD004098,5,Delivery was late
+FDB001618,ORD004100,3,Very satisfied
+FDB001619,ORD004101,1,Good service
+FDB001620,ORD004102,5,Delivery was late
+FDB001621,ORD004103,5,Very satisfied
+FDB001622,ORD004107,5,Delivery was late
+FDB001623,ORD004109,4,Very satisfied
+FDB001624,ORD004112,5,Good service
+FDB001625,ORD004113,4,Good service
+FDB001626,ORD004116,3,Delivery was late
+FDB001627,ORD004118,5,Could be faster
+FDB001628,ORD004123,5,Very satisfied
+FDB001629,ORD004125,2,Could be faster
+FDB001630,ORD004126,5,Very satisfied
+FDB001631,ORD004127,4,Could be faster
+FDB001632,ORD004129,5,Could be faster
+FDB001633,ORD004130,5,Order arrived in good condition
+FDB001634,ORD004132,4,Could be faster
+FDB001635,ORD004136,5,Good service
+FDB001636,ORD004137,3,Good service
+FDB001637,ORD004138,5,Could be faster
+FDB001638,ORD004141,5,Order arrived in good condition
+FDB001639,ORD004144,5,Good service
+FDB001640,ORD004146,3,Good service
+FDB001641,ORD004159,4,Could be faster
+FDB001642,ORD004160,4,Delivery was late
+FDB001643,ORD004162,4,Order arrived in good condition
+FDB001644,ORD004163,5,Good service
+FDB001645,ORD004164,3,Delivery was late
+FDB001646,ORD004170,4,Delivery was late
+FDB001647,ORD004175,5,Good service
+FDB001648,ORD004176,5,Could be faster
+FDB001649,ORD004178,5,Good service
+FDB001650,ORD004179,1,Order arrived in good condition
+FDB001651,ORD004180,4,Delivery was late
+FDB001652,ORD004183,3,Order arrived in good condition
+FDB001653,ORD004184,2,Delivery was late
+FDB001654,ORD004185,5,Delivery was late
+FDB001655,ORD004186,2,Could be faster
+FDB001656,ORD004188,4,Good service
+FDB001657,ORD004189,5,Delivery was late
+FDB001658,ORD004192,5,Very satisfied
+FDB001659,ORD004193,3,Good service
+FDB001660,ORD004194,5,Good service
+FDB001661,ORD004195,3,Order arrived in good condition
+FDB001662,ORD004197,3,Very satisfied
+FDB001663,ORD004198,5,Good service
+FDB001664,ORD004199,5,Good service
+FDB001665,ORD004200,5,Order arrived in good condition
+FDB001666,ORD004202,3,Very satisfied
+FDB001667,ORD004207,5,Very satisfied
+FDB001668,ORD004209,5,Delivery was late
+FDB001669,ORD004210,5,Good service
+FDB001670,ORD004216,5,Very satisfied
+FDB001671,ORD004218,2,Good service
+FDB001672,ORD004219,2,Good service
+FDB001673,ORD004220,3,Very satisfied
+FDB001674,ORD004222,4,Could be faster
+FDB001675,ORD004223,4,Delivery was late
+FDB001676,ORD004225,3,Could be faster
+FDB001677,ORD004228,4,Could be faster
+FDB001678,ORD004231,4,Very satisfied
+FDB001679,ORD004232,4,Order arrived in good condition
+FDB001680,ORD004235,5,Order arrived in good condition
+FDB001681,ORD004236,5,Good service
+FDB001682,ORD004239,5,Could be faster
+FDB001683,ORD004240,4,Very satisfied
+FDB001684,ORD004242,5,Order arrived in good condition
+FDB001685,ORD004246,4,Delivery was late
+FDB001686,ORD004249,4,Order arrived in good condition
+FDB001687,ORD004250,3,Could be faster
+FDB001688,ORD004251,4,Order arrived in good condition
+FDB001689,ORD004254,4,Very satisfied
+FDB001690,ORD004255,4,Could be faster
+FDB001691,ORD004257,5,Good service
+FDB001692,ORD004258,5,Delivery was late
+FDB001693,ORD004260,5,Good service
+FDB001694,ORD004262,4,Order arrived in good condition
+FDB001695,ORD004267,5,Good service
+FDB001696,ORD004271,3,Could be faster
+FDB001697,ORD004274,1,Delivery was late
+FDB001698,ORD004277,5,Good service
+FDB001699,ORD004280,4,Delivery was late
+FDB001700,ORD004281,4,Order arrived in good condition
+FDB001701,ORD004285,3,Delivery was late
+FDB001702,ORD004286,5,Order arrived in good condition
+FDB001703,ORD004288,4,Very satisfied
+FDB001704,ORD004298,4,Delivery was late
+FDB001705,ORD004299,4,Delivery was late
+FDB001706,ORD004300,5,Delivery was late
+FDB001707,ORD004301,3,Good service
+FDB001708,ORD004304,2,Could be faster
+FDB001709,ORD004309,3,Delivery was late
+FDB001710,ORD004311,5,Good service
+FDB001711,ORD004314,5,Order arrived in good condition
+FDB001712,ORD004316,2,Good service
+FDB001713,ORD004321,4,Delivery was late
+FDB001714,ORD004328,4,Delivery was late
+FDB001715,ORD004329,5,Order arrived in good condition
+FDB001716,ORD004330,3,Order arrived in good condition
+FDB001717,ORD004331,3,Order arrived in good condition
+FDB001718,ORD004334,2,Very satisfied
+FDB001719,ORD004338,2,Could be faster
+FDB001720,ORD004339,5,Good service
+FDB001721,ORD004342,4,Delivery was late
+FDB001722,ORD004345,5,Delivery was late
+FDB001723,ORD004348,5,Very satisfied
+FDB001724,ORD004349,5,Very satisfied
+FDB001725,ORD004351,5,Order arrived in good condition
+FDB001726,ORD004357,5,Very satisfied
+FDB001727,ORD004358,4,Very satisfied
+FDB001728,ORD004359,5,Delivery was late
+FDB001729,ORD004361,5,Could be faster
+FDB001730,ORD004363,4,Could be faster
+FDB001731,ORD004365,5,Could be faster
+FDB001732,ORD004367,5,Good service
+FDB001733,ORD004368,4,Could be faster
+FDB001734,ORD004370,5,Order arrived in good condition
+FDB001735,ORD004378,5,Good service
+FDB001736,ORD004380,4,Very satisfied
+FDB001737,ORD004382,4,Good service
+FDB001738,ORD004385,5,Very satisfied
+FDB001739,ORD004387,2,Delivery was late
+FDB001740,ORD004388,4,Order arrived in good condition
+FDB001741,ORD004391,5,Order arrived in good condition
+FDB001742,ORD004394,5,Order arrived in good condition
+FDB001743,ORD004397,5,Order arrived in good condition
+FDB001744,ORD004400,5,Good service
+FDB001745,ORD004402,5,Delivery was late
+FDB001746,ORD004406,5,Delivery was late
+FDB001747,ORD004407,3,Could be faster
+FDB001748,ORD004408,4,Order arrived in good condition
+FDB001749,ORD004409,4,Order arrived in good condition
+FDB001750,ORD004410,5,Order arrived in good condition
+FDB001751,ORD004411,3,Delivery was late
+FDB001752,ORD004412,4,Delivery was late
+FDB001753,ORD004416,5,Could be faster
+FDB001754,ORD004418,5,Delivery was late
+FDB001755,ORD004421,2,Delivery was late
+FDB001756,ORD004423,3,Order arrived in good condition
+FDB001757,ORD004425,4,Could be faster
+FDB001758,ORD004426,4,Good service
+FDB001759,ORD004427,5,Order arrived in good condition
+FDB001760,ORD004433,5,Good service
+FDB001761,ORD004435,5,Good service
+FDB001762,ORD004437,4,Order arrived in good condition
+FDB001763,ORD004439,2,Good service
+FDB001764,ORD004441,2,Good service
+FDB001765,ORD004445,4,Delivery was late
+FDB001766,ORD004446,5,Order arrived in good condition
+FDB001767,ORD004449,5,Could be faster
+FDB001768,ORD004450,3,Order arrived in good condition
+FDB001769,ORD004451,2,Very satisfied
+FDB001770,ORD004453,4,Very satisfied
+FDB001771,ORD004455,2,Could be faster
+FDB001772,ORD004458,4,Could be faster
+FDB001773,ORD004461,3,Could be faster
+FDB001774,ORD004462,5,Delivery was late
+FDB001775,ORD004467,4,Very satisfied
+FDB001776,ORD004468,3,Good service
+FDB001777,ORD004469,4,Could be faster
+FDB001778,ORD004473,5,Good service
+FDB001779,ORD004475,4,Order arrived in good condition
+FDB001780,ORD004476,5,Very satisfied
+FDB001781,ORD004477,2,Could be faster
+FDB001782,ORD004480,4,Very satisfied
+FDB001783,ORD004482,5,Order arrived in good condition
+FDB001784,ORD004484,4,Could be faster
+FDB001785,ORD004485,5,Good service
+FDB001786,ORD004486,5,Order arrived in good condition
+FDB001787,ORD004488,5,Could be faster
+FDB001788,ORD004492,5,Very satisfied
+FDB001789,ORD004494,5,Order arrived in good condition
+FDB001790,ORD004495,4,Could be faster
+FDB001791,ORD004498,4,Could be faster
+FDB001792,ORD004503,4,Order arrived in good condition
+FDB001793,ORD004507,3,Delivery was late
+FDB001794,ORD004508,3,Could be faster
+FDB001795,ORD004509,4,Delivery was late
+FDB001796,ORD004512,5,Could be faster
+FDB001797,ORD004517,4,Very satisfied
+FDB001798,ORD004518,4,Very satisfied
+FDB001799,ORD004519,5,Good service
+FDB001800,ORD004521,5,Could be faster
+FDB001801,ORD004526,4,Very satisfied
+FDB001802,ORD004529,4,Delivery was late
+FDB001803,ORD004531,4,Good service
+FDB001804,ORD004532,4,Delivery was late
+FDB001805,ORD004534,1,Delivery was late
+FDB001806,ORD004535,4,Could be faster
+FDB001807,ORD004536,2,Very satisfied
+FDB001808,ORD004537,5,Very satisfied
+FDB001809,ORD004538,5,Delivery was late
+FDB001810,ORD004542,4,Very satisfied
+FDB001811,ORD004544,4,Very satisfied
+FDB001812,ORD004547,3,Order arrived in good condition
+FDB001813,ORD004548,5,Very satisfied
+FDB001814,ORD004554,3,Very satisfied
+FDB001815,ORD004555,5,Good service
+FDB001816,ORD004556,5,Very satisfied
+FDB001817,ORD004557,1,Good service
+FDB001818,ORD004559,5,Very satisfied
+FDB001819,ORD004561,5,Could be faster
+FDB001820,ORD004563,4,Delivery was late
+FDB001821,ORD004565,5,Delivery was late
+FDB001822,ORD004569,5,Good service
+FDB001823,ORD004572,2,Good service
+FDB001824,ORD004573,5,Could be faster
+FDB001825,ORD004575,5,Very satisfied
+FDB001826,ORD004580,3,Order arrived in good condition
+FDB001827,ORD004581,2,Good service
+FDB001828,ORD004582,5,Good service
+FDB001829,ORD004584,4,Order arrived in good condition
+FDB001830,ORD004587,4,Order arrived in good condition
+FDB001831,ORD004588,5,Could be faster
+FDB001832,ORD004589,4,Good service
+FDB001833,ORD004592,5,Good service
+FDB001834,ORD004593,5,Delivery was late
+FDB001835,ORD004594,4,Order arrived in good condition
+FDB001836,ORD004596,4,Very satisfied
+FDB001837,ORD004597,1,Order arrived in good condition
+FDB001838,ORD004606,5,Order arrived in good condition
+FDB001839,ORD004607,4,Could be faster
+FDB001840,ORD004608,1,Order arrived in good condition
+FDB001841,ORD004612,3,Delivery was late
+FDB001842,ORD004615,1,Order arrived in good condition
+FDB001843,ORD004620,3,Delivery was late
+FDB001844,ORD004621,5,Could be faster
+FDB001845,ORD004622,5,Order arrived in good condition
+FDB001846,ORD004629,5,Delivery was late
+FDB001847,ORD004631,4,Could be faster
+FDB001848,ORD004636,2,Delivery was late
+FDB001849,ORD004639,1,Could be faster
+FDB001850,ORD004644,1,Could be faster
+FDB001851,ORD004647,2,Order arrived in good condition
+FDB001852,ORD004649,5,Very satisfied
+FDB001853,ORD004650,5,Order arrived in good condition
+FDB001854,ORD004651,3,Very satisfied
+FDB001855,ORD004653,5,Delivery was late
+FDB001856,ORD004655,5,Good service
+FDB001857,ORD004658,4,Order arrived in good condition
+FDB001858,ORD004659,3,Good service
+FDB001859,ORD004662,4,Order arrived in good condition
+FDB001860,ORD004665,2,Could be faster
+FDB001861,ORD004668,5,Delivery was late
+FDB001862,ORD004669,4,Order arrived in good condition
+FDB001863,ORD004672,4,Order arrived in good condition
+FDB001864,ORD004674,5,Delivery was late
+FDB001865,ORD004680,2,Could be faster
+FDB001866,ORD004682,5,Delivery was late
+FDB001867,ORD004684,3,Delivery was late
+FDB001868,ORD004687,5,Could be faster
+FDB001869,ORD004689,5,Good service
+FDB001870,ORD004691,5,Order arrived in good condition
+FDB001871,ORD004692,5,Very satisfied
+FDB001872,ORD004699,5,Good service
+FDB001873,ORD004706,1,Good service
+FDB001874,ORD004707,4,Could be faster
+FDB001875,ORD004708,2,Could be faster
+FDB001876,ORD004709,3,Good service
+FDB001877,ORD004710,4,Order arrived in good condition
+FDB001878,ORD004712,4,Very satisfied
+FDB001879,ORD004715,5,Good service
+FDB001880,ORD004716,5,Could be faster
+FDB001881,ORD004719,3,Could be faster
+FDB001882,ORD004720,5,Very satisfied
+FDB001883,ORD004722,5,Order arrived in good condition
+FDB001884,ORD004723,2,Good service
+FDB001885,ORD004726,5,Delivery was late
+FDB001886,ORD004729,3,Good service
+FDB001887,ORD004748,4,Order arrived in good condition
+FDB001888,ORD004750,4,Delivery was late
+FDB001889,ORD004752,5,Good service
+FDB001890,ORD004760,5,Very satisfied
+FDB001891,ORD004763,1,Could be faster
+FDB001892,ORD004766,5,Good service
+FDB001893,ORD004769,4,Order arrived in good condition
+FDB001894,ORD004771,5,Good service
+FDB001895,ORD004776,3,Good service
+FDB001896,ORD004779,1,Very satisfied
+FDB001897,ORD004784,4,Could be faster
+FDB001898,ORD004785,4,Could be faster
+FDB001899,ORD004788,4,Delivery was late
+FDB001900,ORD004792,5,Could be faster
+FDB001901,ORD004797,5,Order arrived in good condition
+FDB001902,ORD004799,5,Order arrived in good condition
+FDB001903,ORD004800,2,Very satisfied
+FDB001904,ORD004801,5,Order arrived in good condition
+FDB001905,ORD004804,4,Good service
+FDB001906,ORD004807,5,Good service
+FDB001907,ORD004809,5,Could be faster
+FDB001908,ORD004810,4,Good service
+FDB001909,ORD004811,5,Delivery was late
+FDB001910,ORD004814,3,Good service
+FDB001911,ORD004816,5,Delivery was late
+FDB001912,ORD004820,1,Very satisfied
+FDB001913,ORD004821,5,Good service
+FDB001914,ORD004825,4,Delivery was late
+FDB001915,ORD004827,5,Order arrived in good condition
+FDB001916,ORD004831,4,Very satisfied
+FDB001917,ORD004834,1,Delivery was late
+FDB001918,ORD004836,4,Could be faster
+FDB001919,ORD004839,1,Good service
+FDB001920,ORD004843,4,Order arrived in good condition
+FDB001921,ORD004845,1,Good service
+FDB001922,ORD004849,5,Order arrived in good condition
+FDB001923,ORD004851,4,Could be faster
+FDB001924,ORD004852,5,Could be faster
+FDB001925,ORD004854,5,Order arrived in good condition
+FDB001926,ORD004859,4,Could be faster
+FDB001927,ORD004862,2,Could be faster
+FDB001928,ORD004863,4,Could be faster
+FDB001929,ORD004864,5,Order arrived in good condition
+FDB001930,ORD004869,5,Delivery was late
+FDB001931,ORD004873,4,Good service
+FDB001932,ORD004878,3,Good service
+FDB001933,ORD004879,4,Delivery was late
+FDB001934,ORD004880,5,Very satisfied
+FDB001935,ORD004881,4,Order arrived in good condition
+FDB001936,ORD004885,5,Could be faster
+FDB001937,ORD004890,5,Order arrived in good condition
+FDB001938,ORD004893,4,Order arrived in good condition
+FDB001939,ORD004895,4,Good service
+FDB001940,ORD004896,4,Order arrived in good condition
+FDB001941,ORD004900,4,Could be faster
+FDB001942,ORD004901,5,Order arrived in good condition
+FDB001943,ORD004904,1,Order arrived in good condition
+FDB001944,ORD004905,5,Good service
+FDB001945,ORD004906,4,Very satisfied
+FDB001946,ORD004908,5,Could be faster
+FDB001947,ORD004914,1,Good service
+FDB001948,ORD004915,5,Could be faster
+FDB001949,ORD004918,5,Could be faster
+FDB001950,ORD004923,4,Very satisfied
+FDB001951,ORD004925,3,Very satisfied
+FDB001952,ORD004926,3,Very satisfied
+FDB001953,ORD004929,5,Very satisfied
+FDB001954,ORD004931,4,Good service
+FDB001955,ORD004936,5,Could be faster
+FDB001956,ORD004938,5,Very satisfied
+FDB001957,ORD004941,4,Could be faster
+FDB001958,ORD004942,5,Could be faster
+FDB001959,ORD004948,2,Could be faster
+FDB001960,ORD004950,2,Good service
+FDB001961,ORD004954,2,Very satisfied
+FDB001962,ORD004960,3,Order arrived in good condition
+FDB001963,ORD004968,5,Very satisfied
+FDB001964,ORD004972,1,Good service
+FDB001965,ORD004976,4,Order arrived in good condition
+FDB001966,ORD004978,5,Could be faster
+FDB001967,ORD004981,5,Good service
+FDB001968,ORD004982,5,Delivery was late
+FDB001969,ORD004983,3,Could be faster
+FDB001970,ORD004989,5,Good service
+FDB001971,ORD004992,5,Good service
+FDB001972,ORD004993,5,Could be faster
+FDB001973,ORD004994,5,Good service
+FDB001974,ORD004996,5,Delivery was late
+FDB001975,ORD004997,4,Very satisfied
+FDB001976,ORD004999,3,Delivery was late

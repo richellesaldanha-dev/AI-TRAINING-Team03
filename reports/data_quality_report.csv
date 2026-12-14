@@ -1,0 +1,10 @@
+dataset,rows,columns,missing_values,duplicate_rows
+orders,5000,6,0,0
+deliveries,4423,7,0,0
+cancellations,577,5,0,0
+courier_availability,180000,5,0,0
+courier_profiles,500,3,0,0
+merchants,120,5,0,0
+customers,800,4,0,0
+city_performance,4,5,0,0
+customer_feedback,1976,4,0,0
