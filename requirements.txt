@@ -14,3 +14,10 @@ python-dateutil==4.0.0
 python-dotenv==1.2.4
 seaborn==0.13.2
 tzdata==2026.6
+
+# RAG and Knowledge Base
+chromadb==1.5.9
+langchain-text-splitters==1.2.0
+pypdf==7.4.0
+reportlab==5.1.3
+sentence-transformers==6.3.0

@@ -1,11 +1,17 @@
+# Python
 __pycache__/
 *.py[cod]
+*.pyc
+
+# Virtual environment
 .venv/
-venv/
+
+# Environment variables
 .env
+
+# Generated vector database
+knowledge_base/vector_store/
+
+# OS files
 .DS_Store
 Thumbs.db
-.env
-.venv/
-__pycache__/
-*.pyc
