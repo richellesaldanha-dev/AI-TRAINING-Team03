@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DeliveryIQ | Operations Intelligence</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <script src="{{ url_for('plotly_script') }}"></script>
+</head>
+
+<body>
+
+<aside class="sidebar">
+
+    <div class="brand">
+        <div class="brand-icon">D</div>
+        <div>
+            <h2>DeliveryIQ</h2>
+            <small>QuickDrop Intelligence</small>
+        </div>
+    </div>
+
+    <div class="nav-label">WORKSPACE</div>
+
+    <nav>
+        <a href="#overview">Overview</a>
+        <a href="#analytics">Analytics</a>
+        <a href="#assistant">AI Assistant</a>
+        <a href="#city-table">City Performance</a>
+    </nav>
+
+    <div class="sidebar-footer">
+        <span class="status-dot"></span>
+        Operations Intelligence
+        <p>Team 03 | AI Capstone</p>
+    </div>
+
+</aside>
+
+<main class="main-content">
+
+    <header class="topbar">
+        <div>
+            <span class="eyebrow">QUICKDROP OPERATIONS</span>
+            <h1>Operations Dashboard</h1>
+            <p>Monitor performance and uncover operational insights.</p>
+        </div>
+
+        <button id="refresh-button" class="primary-button">
+            Refresh Data
+        </button>
+    </header>
+
+    <div id="dashboard-status" role="status">
+        Loading operational data...
+    </div>
+
+    <section id="overview" class="kpi-grid">
+
+        <article class="kpi-card">
+            <span>Total Orders</span>
+            <h2 id="total-orders">--</h2>
+            <p>All recorded orders</p>
+        </article>
+
+        <article class="kpi-card">
+            <span>Average Delivery Time</span>
+            <h2 id="average-delivery">--</h2>
+            <p>Completed deliveries</p>
+        </article>
+
+        <article class="kpi-card">
+            <span>Cancellation Rate</span>
+            <h2 id="cancellation-rate">--</h2>
+            <p>Cancelled orders / total orders</p>
+        </article>
+
+        <article class="kpi-card">
+            <span>SLA Breach Rate</span>
+            <h2 id="sla-breach">--</h2>
+            <p>40-minute delivery target</p>
+        </article>
+
+    </section>
+
+    <section id="analytics">
+
+        <div class="section-heading">
+            <h2>Operational Analytics</h2>
+            <p>Explore performance across QuickDrop cities.</p>
+        </div>
+
+        <div class="chart-grid">
+
+            <article class="panel">
+                <div id="chart-city_performance"></div>
+            </article>
+
+            <article class="panel">
+                <div id="chart-cancellation_rates"></div>
+            </article>
+
+            <article class="panel">
+                <div id="chart-delivery_times"></div>
+            </article>
+
+            <article class="panel">
+                <div id="chart-cancellation_reasons"></div>
+            </article>
+
+            <article class="panel">
+                <div id="chart-courier_availability"></div>
+            </article>
+
+            <article class="panel">
+                <div id="chart-sla_breach_rates"></div>
+            </article>
+
+        </div>
+
+    </section>
+
+    <section id="city-table" class="panel table-panel">
+
+        <h2>City Performance Summary</h2>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>City</th>
+                        <th>Total Orders</th>
+                        <th>Completed</th>
+                        <th>Cancelled</th>
+                        <th>Cancellation Rate</th>
+                    </tr>
+                </thead>
+                <tbody id="city-table-body"></tbody>
+            </table>
+        </div>
+
+    </section>
+
+    <section id="assistant" class="panel assistant-panel">
+
+        <div class="assistant-header">
+            <div>
+                <span class="eyebrow">AI-POWERED INTELLIGENCE</span>
+                <h2>DeliveryIQ Assistant</h2>
+                <p>Ask questions about operations, policies and performance.</p>
+            </div>
+
+            <button id="clear-chat" class="secondary-button">
+                Clear Chat
+            </button>
+        </div>
+
+        <div class="suggestions">
+            <button class="suggestion">
+                Which city has the highest cancellation rate?
+            </button>
+
+            <button class="suggestion">
+                What is QuickDrop's delivery SLA policy?
+            </button>
+
+            <button class="suggestion">
+                Why is Bangalore experiencing high cancellations?
+            </button>
+        </div>
+
+        <div id="chat-messages" aria-live="polite">
+
+            <div class="message assistant-message">
+                Hello! I am DeliveryIQ. Ask me about delivery
+                performance, cancellations, courier availability,
+                operational investigations or business policies.
+            </div>
+
+        </div>
+
+        <div id="chat-loading" hidden>
+            Analyzing your question...
+        </div>
+
+        <form id="chat-form">
+
+            <input
+                id="chat-input"
+                type="text"
+                maxlength="2000"
+                placeholder="Ask DeliveryIQ a question..."
+                autocomplete="off"
+                aria-label="Your question"
+                required
+            >
+
+            <button id="send-button"
+                    type="submit"
+                    class="primary-button">
+                Send
+            </button>
+
+        </form>
+
+        <p class="disclaimer">
+            AI-generated insights are based on available operational
+            data and policy documents. Verify important decisions.
+        </p>
+
+    </section>
+
+    <footer>
+        DeliveryIQ — QuickDrop Operations Intelligence |
+        AI Capstone Project | Team 03
+    </footer>
+
+</main>
+
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+
+</body>
+</html>
